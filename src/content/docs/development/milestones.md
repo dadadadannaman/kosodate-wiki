@@ -7,7 +7,7 @@ age_max_months: 18
 ---
 
 - **対象**: 0〜1歳半の赤ちゃんの保護者
-- **出典**: こども家庭庁「令和5年乳幼児身体発育調査」／米国CDC 発達マイルストーン（75%以上の子ができる月齢）
+- **出典**: [こども家庭庁「令和5年乳幼児身体発育調査」](https://www.cfa.go.jp/policies/boshihoken/r5-nyuuyoujityousa)／[米国CDC 発達マイルストーン](https://www.cdc.gov/act-early/media/pdfs/2025/06/Milestone-Brochure.pdf)（75%以上の子ができる月齢）
 
 ## 結論
 

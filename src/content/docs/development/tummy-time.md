@@ -7,7 +7,7 @@ age_max_months: 12
 ---
 
 - **対象**: 0歳の赤ちゃんの保護者
-- **出典**: WHO「Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age」（2019年）／米国小児科学会（AAP）の案内
+- **出典**: [WHO 5歳未満の身体活動・座位・睡眠ガイドライン（2019年）](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)／[米国小児科学会（AAP）Back to Sleep, Tummy to Play](https://www.childrensmedgroup.org/Back-to-Sleep-Tummy-to-Play)
 
 ## 結論
 

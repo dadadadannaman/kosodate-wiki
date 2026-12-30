@@ -430,3 +430,7 @@ header.header site-search kbd {
   .sl-markdown-content th,
   .sl-markdown-content td { min-width: 7.5rem; }
 }
+@media (max-width: 50rem) {
+  header.header .header { grid-template-columns: auto 1fr !important; }
+  header.header .wiki-search { margin-left: auto !important; }
+}

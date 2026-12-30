@@ -10,7 +10,6 @@ const base = import.meta.env.BASE_URL;
 		autocomplete="off"
 		aria-label="検索"
 	/>
-	<kbd>/</kbd>
 	<div id="wiki-search-results" hidden></div>
 </div>
 
@@ -104,15 +103,6 @@ const base = import.meta.env.BASE_URL;
 		min-width: 0;
 		padding: 0;
 	}
-	.wiki-search kbd {
-		background: #ffffff;
-		border: 1px solid #e2e4e7;
-		border-radius: 4px;
-		color: #717780;
-		font-size: 0.75rem;
-		padding: 0 0.35rem;
-		flex: none;
-	}
 	#wiki-search-results {
 		position: absolute;
 		top: calc(100% + 6px);
@@ -153,5 +143,11 @@ const base = import.meta.env.BASE_URL;
 		font-size: 0.9rem;
 		margin: 0;
 		padding: 0.55rem 0.7rem;
+	}
+	@media (max-width: 50rem) {
+		.wiki-search {
+			margin-left: auto;
+			justify-self: end;
+		}
 	}
 </style>

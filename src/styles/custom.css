@@ -416,3 +416,7 @@ header.header site-search kbd {
   .sl-markdown-content h3 { margin-top: 1rem; margin-bottom: 0.4rem; }
   .wiki-heading-row { margin-top: 1.2rem; margin-bottom: 0.5rem; }
 }
+@media (max-width: 50rem) {
+  header.header .header { grid-template-columns: auto 1fr; }
+  header.header .right-group { display: none; }
+}

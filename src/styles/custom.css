@@ -473,3 +473,5 @@ header.header site-search kbd {
   border-bottom: none;
   padding-bottom: 0;
 }
+.sl-markdown-content th,
+.sl-markdown-content td { padding-inline: 0.75rem; }

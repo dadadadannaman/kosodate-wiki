@@ -1,0 +1,40 @@
+---
+title: 子育てwiki（試作）
+description: 育児情報を体系的にまとめる、みんなが見られるオープンなデータベースの試作
+template: splash
+hero:
+  tagline: 困ったときに引ける、出典つきの子育て知識ベース。いまは試作で、記事は1本だけあります。
+  actions:
+    - text: カテゴリを見る
+      link: /pregnancy/
+      icon: right-arrow
+    - text: 編集方針（案）
+      link: /meta/editorial-policy/
+      icon: document
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## カテゴリ（14分類・案）
+
+<CardGrid>
+	<Card title="妊娠・出産" icon="open-book">[妊娠・出産の記事一覧へ](/pregnancy/)</Card>
+	<Card title="食事" icon="open-book">[食事の記事一覧へ](/feeding/)</Card>
+	<Card title="睡眠" icon="open-book">[睡眠の記事一覧へ](/sleep/)</Card>
+	<Card title="健康・病気" icon="open-book">[健康・病気の記事一覧へ](/health/)</Card>
+	<Card title="発達" icon="open-book">[発達の記事一覧へ](/development/)</Card>
+	<Card title="安全・事故防止" icon="open-book">[安全・事故防止の記事一覧へ](/safety/)</Card>
+	<Card title="毎日のお世話" icon="open-book">[毎日のお世話の記事一覧へ](/daily-care/)</Card>
+	<Card title="遊び・学び" icon="open-book">[遊び・学びの記事一覧へ](/play/)</Card>
+	<Card title="行動・心・しつけ" icon="open-book">[行動・心・しつけの記事一覧へ](/behavior/)</Card>
+	<Card title="保育園・幼稚園・学校" icon="open-book">[保育園・幼稚園・学校の記事一覧へ](/school/)</Card>
+	<Card title="お金・制度・手続き" icon="open-book">[お金・制度・手続きの記事一覧へ](/money/)</Card>
+	<Card title="親の体と心" icon="open-book">[親の体と心の記事一覧へ](/parents/)</Card>
+	<Card title="家族・分担・仕事" icon="open-book">[家族・分担・仕事の記事一覧へ](/family/)</Card>
+	<Card title="グッズ・住まい・外出" icon="open-book">[グッズ・住まい・外出の記事一覧へ](/goods/)</Card>
+</CardGrid>
+
+## いま困っているとき
+
+発熱・誤飲などの緊急時は、この試作ではなく、かかりつけ医や自治体・公的機関の案内を先に確認してください。緊急時の入口ページは、公式リンクを集めて別に作る予定です。

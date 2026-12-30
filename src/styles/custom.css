@@ -504,3 +504,4 @@ header.header site-search kbd {
     transform: translateY(-50%);
   }
 }
+body { border-top: none; }

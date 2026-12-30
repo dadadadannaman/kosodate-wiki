@@ -8,6 +8,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: '子育てwiki（試作）',
+			customCss: ['./src/styles/custom.css'],
 			defaultLocale: 'ja',
 			locales: { root: { label: '日本語', lang: 'ja' } },
 			sidebar: [

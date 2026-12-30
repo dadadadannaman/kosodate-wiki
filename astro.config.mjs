@@ -22,7 +22,7 @@ export default defineConfig({
 			{ label: '遊び・学び', items: [{ autogenerate: { directory: 'play' } }] },
 			{ label: '行動・心・しつけ', items: [{ autogenerate: { directory: 'behavior' } }] },
 			{ label: '保育園・幼稚園・学校', items: [{ autogenerate: { directory: 'school' } }] },
-			{ label: '親の体と心', items: [{ autogenerate: { directory: 'parents' } }] },
+			{ label: '親の体と心', items: [{ slug: 'parents/postpartum-depression' }] },
 			{ label: 'このwikiについて', items: [{ slug: 'meta/editorial-policy' }, { slug: 'meta/article-template' }] },
 			],
 		}),

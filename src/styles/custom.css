@@ -1,7 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap");
+
 :root,
 :root[data-theme="dark"] {
-  --sl-font: "Yu Gothic", "YuGothic", "游ゴシック", "Hiragino Kaku Gothic ProN",
-    "Noto Sans JP", Meiryo, system-ui, sans-serif;
+  --sl-font: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+    Meiryo, system-ui, sans-serif;
   --sl-color-accent-low: #e9f0ec;
   --sl-color-accent: #306182;
   --sl-color-accent-high: #1d3d52;

@@ -1,0 +1,31 @@
+---
+import MobileMenuFooter from '@astrojs/starlight/components/MobileMenuFooter.astro';
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
+import SidebarSublist from './SidebarSublist.astro';
+
+const { sidebar } = Astro.locals.starlightRoute;
+---
+
+<SidebarPersister><SidebarSublist sublist={sidebar} /></SidebarPersister>
+
+<div class="md:sl-hidden"><MobileMenuFooter /></div>
+
+<script>
+	// 現在のページを含むグループは永続化状態に関わらず常に開く
+	document
+		.querySelectorAll<HTMLDetailsElement>('#starlight__sidebar details[data-has-current="true"]')
+		.forEach((details) => {
+			details.open = true;
+		});
+
+	// 大カテゴリリンクをクリックしたときはトグルを閉じずに開いたままページ遷移する
+	document
+		.querySelectorAll<HTMLAnchorElement>('#starlight__sidebar summary a.group-link')
+		.forEach((link) => {
+			link.addEventListener('click', (e) => {
+				e.stopPropagation();
+				const details = link.closest('details');
+				if (details) details.open = true;
+			});
+		});
+</script>

@@ -10,7 +10,7 @@ export default defineConfig({
 			title: '子育てwiki（試作）',
 			customCss: ['./src/styles/custom.css'],
 			tableOfContents: false,
-			components: { SiteTitle: './src/components/SiteTitle.astro', Search: './src/components/Search.astro', Head: './src/components/Head.astro' },
+			components: { SiteTitle: './src/components/SiteTitle.astro', Search: './src/components/Search.astro', Head: './src/components/Head.astro', Sidebar: './src/components/Sidebar.astro' },
 			defaultLocale: 'ja',
 			locales: { root: { label: '日本語', lang: 'ja' } },
 			sidebar: [

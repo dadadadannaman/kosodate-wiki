@@ -1,4 +1,6 @@
 ---
+sidebar:
+  hidden: true
 title: このwikiについて
 description: 編集方針と記事テンプレート
 ---

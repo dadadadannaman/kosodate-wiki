@@ -452,3 +452,5 @@ header.header site-search kbd {
 .sidebar-content a { font-weight: 400; }
 .sl-markdown-content ul,
 .sl-markdown-content ol { padding-inline-start: 1.2rem; }
+.sl-markdown-content th,
+.sl-markdown-content td { white-space: nowrap; }

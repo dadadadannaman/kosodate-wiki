@@ -512,3 +512,5 @@ main h1 { margin-top: 0; }
 .wiki-panel { padding-top: 6px; padding-bottom: 6px; }
 .sl-markdown-content .wiki-article-list,
 .sl-markdown-content .wiki-list { margin-top: 0; margin-bottom: 0; }
+.wiki-panel .wiki-article-list li:first-child { border-top: none; }
+.wiki-panel .wiki-article-list li:last-child { border-bottom: none; }

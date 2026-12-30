@@ -10,6 +10,7 @@ export default defineConfig({
 			title: '子育てwiki',
 			customCss: ['./src/styles/custom.css'],
 			tableOfContents: false,
+			pagination: false,
 			components: { SiteTitle: './src/components/SiteTitle.astro', Search: './src/components/Search.astro', PageTitle: './src/components/PageTitle.astro' },
 			defaultLocale: 'ja',
 			locales: { root: { label: '日本語', lang: 'ja' } },

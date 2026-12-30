@@ -3,11 +3,12 @@ import { getCollection } from 'astro:content';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
+const { limit = 5 } = Astro.props;
 const docs = await getCollection('docs');
 const articles = docs
 	.filter((d) => d.id.includes('/') && !d.id.endsWith('/index') && !d.id.startsWith('meta/'))
 	.sort((a, b) => (b.data.updated?.getTime() ?? 0) - (a.data.updated?.getTime() ?? 0))
-	.slice(0, 10);
+	.slice(0, limit);
 ---
 
 <ul class="wiki-article-list">

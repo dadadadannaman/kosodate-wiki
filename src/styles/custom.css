@@ -1,54 +1,50 @@
-:root {
-  --sl-font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
-    "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
-    "Yu Gothic UI", sans-serif;
-  --sl-color-accent-low: #e8f0fe;
-  --sl-color-accent: #2383e2;
-  --sl-color-accent-high: #0b4f8a;
+:root,
+:root[data-theme="dark"] {
+  --sl-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN",
+    "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  --sl-color-accent-low: #eaf3ff;
+  --sl-color-accent: #3366cc;
+  --sl-color-accent-high: #0b0080;
   --sl-color-white: #ffffff;
-  --sl-color-gray-1: #f7f7f5;
-  --sl-color-gray-2: #ececea;
-  --sl-color-gray-3: #d9d9d6;
-  --sl-color-gray-4: #9b9b97;
-  --sl-color-gray-5: #6f6f6b;
-  --sl-color-gray-6: #37352f;
-  --sl-color-black: #1a1a18;
-  --sl-content-width: 44rem;
-  --sl-line-height: 1.75;
+  --sl-color-gray-1: #f8f9fa;
+  --sl-color-gray-2: #eaecf0;
+  --sl-color-gray-3: #c8ccd1;
+  --sl-color-gray-4: #72777d;
+  --sl-color-gray-5: #54595d;
+  --sl-color-gray-6: #202122;
+  --sl-color-black: #000000;
+  --sl-color-bg: #ffffff;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #f8f9fa;
+  --sl-color-text: #202122;
+  --sl-content-width: 52rem;
+  --sl-line-height: 1.7;
+  color-scheme: light;
 }
 
-:root[data-theme="dark"] {
-  --sl-color-accent-low: #1c2f45;
-  --sl-color-accent: #529cca;
-  --sl-color-accent-high: #c7e3f7;
-  --sl-color-white: #191919;
-  --sl-color-gray-1: #202020;
-  --sl-color-gray-2: #2f2f2f;
-  --sl-color-gray-3: #3f3f3f;
-  --sl-color-gray-4: #8a8a86;
-  --sl-color-gray-5: #b8b8b3;
-  --sl-color-gray-6: #e6e6e3;
-  --sl-color-black: #f2f2f0;
+starlight-theme-select {
+  display: none;
 }
 
 body {
-  color: var(--sl-color-gray-6);
-  -webkit-font-smoothing: antialiased;
+  background: #ffffff;
+  color: #202122;
 }
 
 header.header {
-  background: color-mix(in srgb, var(--sl-color-white) 88%, transparent);
-  border-bottom: 1px solid var(--sl-color-gray-2);
-  backdrop-filter: blur(10px);
+  background: #ffffff;
+  border-bottom: 1px solid #c8ccd1;
+  backdrop-filter: none;
 }
 
 .site-title {
-  font-size: 1rem;
-  font-weight: 600;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  font-size: 1.1rem;
+  font-weight: 400;
 }
 
 .hero {
-  padding-block: clamp(2.5rem, 8vw, 4.5rem);
+  padding-block: 2rem 1rem;
   text-align: left;
 }
 
@@ -58,123 +54,132 @@ header.header {
 }
 
 .hero h1 {
-  font-size: clamp(2rem, 6vw, 2.9rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.25;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  font-size: clamp(1.9rem, 6vw, 2.6rem);
+  font-weight: 400;
+  line-height: 1.3;
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 0.4rem;
+  width: 100%;
 }
 
 .hero .tagline {
-  color: var(--sl-color-gray-5);
-  font-size: 1.05rem;
-  line-height: 1.85;
-  max-width: 36rem;
+  color: #202122;
+  font-size: 1rem;
+  line-height: 1.7;
 }
 
 .sl-link-button {
-  border-radius: 6px;
-  font-weight: 500;
-  padding-inline: 1.1rem;
+  border-radius: 2px;
+  font-weight: 400;
+}
+
+.card-grid {
+  gap: 0;
 }
 
 .card {
-  border: 1px solid var(--sl-color-gray-2);
-  border-radius: 8px;
-  background: var(--sl-color-white);
-  box-shadow: 0 1px 2px rgb(15 15 15 / 4%);
-  transition: background 0.12s ease;
+  border: none;
+  border-bottom: 1px solid #eaecf0;
+  border-radius: 0;
+  background: #ffffff;
+  box-shadow: none;
+  padding: 0.7rem 0.2rem;
 }
 
 .card:hover {
-  background: var(--sl-color-gray-1);
+  background: #f8f9fa;
 }
 
 .card .title {
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .card .icon {
-  color: var(--sl-color-gray-4);
+  display: none;
 }
 
 .card a {
-  color: var(--sl-color-gray-5);
-  font-size: 0.92rem;
+  color: #3366cc;
   text-decoration: none;
 }
 
 .card a:hover {
-  color: var(--sl-color-accent);
+  text-decoration: underline;
 }
 
 .sl-markdown-content h1 {
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  font-weight: 400;
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 0.4rem;
 }
 
 .sl-markdown-content h2 {
-  font-size: 1.35rem;
-  font-weight: 600;
-  margin-top: 2.6rem;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  border-bottom: 1px solid #a2a9b1;
+  padding-bottom: 0.3rem;
+  margin-top: 2.2rem;
 }
 
 .sl-markdown-content h3 {
-  font-size: 1.1rem;
-  font-weight: 600;
+  font-size: 1.15rem;
+  font-weight: 700;
 }
 
 .sl-markdown-content a {
-  color: inherit;
-  text-decoration-color: var(--sl-color-gray-3);
-  text-underline-offset: 0.2em;
+  color: #3366cc;
+  text-decoration: none;
 }
 
 .sl-markdown-content a:hover {
-  color: var(--sl-color-accent);
+  text-decoration: underline;
 }
 
 .sl-markdown-content blockquote {
-  border-inline-start: 3px solid var(--sl-color-black);
-  color: var(--sl-color-gray-6);
-}
-
-.sl-markdown-content table {
-  font-size: 0.94rem;
+  border-inline-start: 3px solid #c8ccd1;
+  color: #54595d;
 }
 
 .sl-markdown-content th,
 .sl-markdown-content td {
-  border-color: var(--sl-color-gray-2);
+  border-color: #a2a9b1;
+}
+
+.sl-markdown-content th {
+  background: #eaecf0;
 }
 
 .sidebar-pane {
-  background: var(--sl-color-gray-1);
-  border-inline-end: 1px solid var(--sl-color-gray-2);
+  background: #f8f9fa;
+  border-inline-end: 1px solid #c8ccd1;
 }
 
 .sidebar-content a {
-  border-radius: 6px;
-  color: var(--sl-color-gray-5);
+  border-radius: 0;
+  color: #3366cc;
 }
 
 .sidebar-content a:hover {
-  background: var(--sl-color-gray-2);
-  color: var(--sl-color-gray-6);
+  background: transparent;
+  text-decoration: underline;
 }
 
 .sidebar-content a[aria-current="page"] {
-  background: var(--sl-color-gray-2);
-  color: var(--sl-color-gray-6);
-  font-weight: 600;
+  background: transparent;
+  color: #202122;
+  font-weight: 700;
 }
 
 .right-sidebar {
-  border-inline-start: 1px solid var(--sl-color-gray-2);
+  border-inline-start: 1px solid #eaecf0;
 }
 
 .pagination-links a {
-  border: 1px solid var(--sl-color-gray-2);
-  border-radius: 8px;
+  border: 1px solid #c8ccd1;
+  border-radius: 2px;
   box-shadow: none;
 }

@@ -1,0 +1,157 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="wiki-search" data-base={base}>
+	<input
+		id="wiki-search-input"
+		type="search"
+		placeholder="検索"
+		autocomplete="off"
+		aria-label="検索"
+	/>
+	<kbd>/</kbd>
+	<div id="wiki-search-results" hidden></div>
+</div>
+
+<script>
+	const wrap = document.querySelector('.wiki-search') as HTMLElement;
+	const input = document.getElementById('wiki-search-input') as HTMLInputElement;
+	const results = document.getElementById('wiki-search-results') as HTMLElement;
+	const base = wrap.dataset.base || '/';
+	let pagefind: any = null;
+	let timer: ReturnType<typeof setTimeout>;
+
+	async function loadPagefind() {
+		if (!pagefind) {
+			pagefind = await import(/* @vite-ignore */ `${base}pagefind/pagefind.js`);
+			await pagefind.init();
+		}
+		return pagefind;
+	}
+
+	input.addEventListener('input', () => {
+		clearTimeout(timer);
+		const q = input.value.trim();
+		if (!q) {
+			results.hidden = true;
+			results.innerHTML = '';
+			return;
+		}
+		timer = setTimeout(async () => {
+			try {
+				const pf = await loadPagefind();
+				const search = await pf.search(q);
+				const items = await Promise.all(search.results.slice(0, 8).map((r: any) => r.data()));
+				if (!items.length) {
+					results.innerHTML = '<p class="wiki-search-empty">見つかりませんでした</p>';
+				} else {
+					results.innerHTML = items
+						.map(
+							(it: any) =>
+								`<a class="wiki-search-item" href="${it.url}"><span class="wiki-search-title">${it.meta?.title ?? it.url}</span><span class="wiki-search-excerpt">${it.excerpt ?? ''}</span></a>`
+						)
+						.join('');
+				}
+				results.hidden = false;
+			} catch {
+				results.innerHTML = '<p class="wiki-search-empty">検索できませんでした</p>';
+				results.hidden = false;
+			}
+		}, 200);
+	});
+
+	document.addEventListener('click', (e) => {
+		if (!wrap.contains(e.target as Node)) results.hidden = true;
+	});
+	input.addEventListener('focus', () => {
+		if (results.innerHTML) results.hidden = false;
+	});
+	document.addEventListener('keydown', (e) => {
+		const target = e.target as HTMLElement;
+		if (e.key === 'Escape') results.hidden = true;
+		if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+		if (target.closest('input, textarea, select, [contenteditable]')) return;
+		e.preventDefault();
+		input.focus();
+	});
+</script>
+
+<style>
+	.wiki-search {
+		position: relative;
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		margin-left: auto;
+		background: #ffffff;
+		border: 1px solid #e2e4e7;
+		border-radius: 8px;
+		padding: 0.35rem 0.7rem;
+		width: min(320px, 45vw);
+	}
+	.wiki-search:focus-within {
+		border-color: #c6ccd1;
+	}
+	#wiki-search-input {
+		border: none;
+		outline: none;
+		background: transparent;
+		font: inherit;
+		font-size: 0.92rem;
+		color: #20252b;
+		width: 100%;
+		min-width: 0;
+		padding: 0;
+	}
+	.wiki-search kbd {
+		background: #ffffff;
+		border: 1px solid #e2e4e7;
+		border-radius: 4px;
+		color: #717780;
+		font-size: 0.75rem;
+		padding: 0 0.35rem;
+		flex: none;
+	}
+	#wiki-search-results {
+		position: absolute;
+		top: calc(100% + 6px);
+		right: 0;
+		width: min(420px, 90vw);
+		background: #ffffff;
+		border: 1px solid #e2e4e7;
+		border-radius: 12px;
+		box-shadow: 0 8px 30px rgb(15 15 15 / 10%);
+		padding: 0.4rem;
+		z-index: 50;
+		max-height: 70vh;
+		overflow: auto;
+	}
+	:global(.wiki-search-item) {
+		display: block;
+		padding: 0.55rem 0.7rem;
+		border-radius: 8px;
+		text-decoration: none;
+	}
+	:global(.wiki-search-item:hover) {
+		background: #f3f4f5;
+	}
+	:global(.wiki-search-title) {
+		display: block;
+		font-weight: 600;
+		color: #20252b;
+		font-size: 0.94rem;
+	}
+	:global(.wiki-search-excerpt) {
+		display: block;
+		color: #717780;
+		font-size: 0.85rem;
+		line-height: 1.6;
+	}
+	:global(.wiki-search-empty) {
+		color: #717780;
+		font-size: 0.9rem;
+		margin: 0;
+		padding: 0.55rem 0.7rem;
+	}
+</style>

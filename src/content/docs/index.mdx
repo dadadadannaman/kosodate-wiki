@@ -6,33 +6,49 @@ hero:
   tagline: 困ったときに引ける、出典つきの子育て知識ベース。いまは試作で、記事は1本だけあります。
   actions:
     - text: カテゴリを見る
-      link: /pregnancy/
+      link: ./pregnancy/
       icon: right-arrow
     - text: 編集方針（案）
-      link: /meta/editorial-policy/
+      link: ./meta/editorial-policy/
       icon: document
       variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
+<div class="wiki-panel">
+	<p class="wiki-panel-title">お知らせ</p>
+	<ul class="wiki-list">
+		<li>試作公開中です。記事は「離乳食はいつから始めるか」の1本だけあります。</li>
+		<li>発熱・誤飲などの緊急時は、かかりつけ医や自治体・公的機関の案内を先に確認してください。</li>
+	</ul>
+</div>
+
+## 最近の記事
+
+<div class="wiki-panel">
+	<ul class="wiki-list">
+		<li><a href="./feeding/weaning-start/">離乳食はいつから始めるか</a><span class="wiki-meta">食事</span></li>
+	</ul>
+</div>
+
 ## カテゴリ（14分類・案）
 
 <CardGrid>
-	<Card title="妊娠・出産">[妊娠・出産の記事一覧へ](/pregnancy/)</Card>
-	<Card title="食事">[食事の記事一覧へ](/feeding/)</Card>
-	<Card title="睡眠">[睡眠の記事一覧へ](/sleep/)</Card>
-	<Card title="健康・病気">[健康・病気の記事一覧へ](/health/)</Card>
-	<Card title="発達">[発達の記事一覧へ](/development/)</Card>
-	<Card title="安全・事故防止">[安全・事故防止の記事一覧へ](/safety/)</Card>
-	<Card title="毎日のお世話">[毎日のお世話の記事一覧へ](/daily-care/)</Card>
-	<Card title="遊び・学び">[遊び・学びの記事一覧へ](/play/)</Card>
-	<Card title="行動・心・しつけ">[行動・心・しつけの記事一覧へ](/behavior/)</Card>
-	<Card title="保育園・幼稚園・学校">[保育園・幼稚園・学校の記事一覧へ](/school/)</Card>
-	<Card title="お金・制度・手続き">[お金・制度・手続きの記事一覧へ](/money/)</Card>
-	<Card title="親の体と心">[親の体と心の記事一覧へ](/parents/)</Card>
-	<Card title="家族・分担・仕事">[家族・分担・仕事の記事一覧へ](/family/)</Card>
-	<Card title="グッズ・住まい・外出">[グッズ・住まい・外出の記事一覧へ](/goods/)</Card>
+	<Card title="妊娠・出産">妊婦健診、出産準備、産後の体、手続き。[記事一覧へ](./pregnancy/)</Card>
+	<Card title="食事">授乳、ミルク、離乳食、幼児食、アレルギー。[記事一覧へ](./feeding/)</Card>
+	<Card title="睡眠">寝かしつけ、夜泣き、昼寝、生活リズム。[記事一覧へ](./sleep/)</Card>
+	<Card title="健康・病気">発熱、予防接種、健診、受診の目安。[記事一覧へ](./health/)</Card>
+	<Card title="発達">月齢の目安、運動、言葉、社会性。[記事一覧へ](./development/)</Card>
+	<Card title="安全・事故防止">誤飲、転倒、窒息、水回り、災害時の備え。[記事一覧へ](./safety/)</Card>
+	<Card title="毎日のお世話">おむつ、風呂、着替え、抱っこ、トイレ。[記事一覧へ](./daily-care/)</Card>
+	<Card title="遊び・学び">月齢別の遊び、おもちゃ、絵本、外遊び。[記事一覧へ](./play/)</Card>
+	<Card title="行動・心・しつけ">イヤイヤ期、きょうだい、友達関係、叱り方。[記事一覧へ](./behavior/)</Card>
+	<Card title="保育園・幼稚園・学校">保活、入園準備、慣らし保育、小1の壁。[記事一覧へ](./school/)</Card>
+	<Card title="お金・制度・手続き">児童手当、医療費助成、育休給付、保育料。[記事一覧へ](./money/)</Card>
+	<Card title="親の体と心">産後うつ、睡眠不足、体調回復、相談先。[記事一覧へ](./parents/)</Card>
+	<Card title="家族・分担・仕事">家事育児分担、復職、祖父母との関係。[記事一覧へ](./family/)</Card>
+	<Card title="グッズ・住まい・外出">ベビー用品、部屋づくり、旅行、地域の支援。[記事一覧へ](./goods/)</Card>
 </CardGrid>
 
 ## いま困っているとき

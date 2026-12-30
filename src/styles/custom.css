@@ -398,6 +398,6 @@ header.header site-search kbd {
 
 @media (max-width: 50rem) {
   #sidebar-toggle {
-    display: none;
+    display: none !important;
   }
 }

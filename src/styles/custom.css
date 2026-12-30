@@ -454,3 +454,14 @@ header.header site-search kbd {
 .sl-markdown-content ol { padding-inline-start: 1.2rem; }
 .sl-markdown-content th,
 .sl-markdown-content td { white-space: nowrap; }
+.sl-heading-wrapper {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  flex-wrap: nowrap;
+}
+.sl-heading-wrapper > h2 {
+  flex: 1;
+  min-width: 0;
+}
+.sl-anchor-link { flex: none; }

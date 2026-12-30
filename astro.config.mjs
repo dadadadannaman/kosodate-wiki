@@ -18,7 +18,6 @@ export default defineConfig({
 			{ label: '食事', items: [{ autogenerate: { directory: 'feeding' } }] },
 			{ label: '健康・病気', items: [{ autogenerate: { directory: 'health' } }] },
 			{ label: '発達', items: [{ autogenerate: { directory: 'development' } }] },
-			{ label: '安全・事故防止', items: [{ autogenerate: { directory: 'safety' } }] },
 			{ label: '毎日のお世話', items: [{ autogenerate: { directory: 'daily-care' } }] },
 			{ label: '遊び・学び', items: [{ autogenerate: { directory: 'play' } }] },
 			{ label: '行動・心・しつけ', items: [{ autogenerate: { directory: 'behavior' } }] },

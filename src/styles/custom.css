@@ -406,3 +406,6 @@ header.header site-search kbd {
 .sl-anchor-link svg { width: 0.7em; height: 0.7em; }
 .card { position: relative; }
 .card a::after { content: ""; position: absolute; inset: 0; }
+.wiki-heading-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.wiki-heading-row h2 { margin: 0; }
+.wiki-heading-row a { white-space: nowrap; font-size: 0.9rem; }

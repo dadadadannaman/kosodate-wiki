@@ -401,3 +401,5 @@ header.header site-search kbd {
     display: none !important;
   }
 }
+
+.wiki-article-list .wiki-meta { margin-left: 0; }

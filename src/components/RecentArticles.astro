@@ -1,24 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
-import { formatAgeRange } from '../lib/age';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const categoryNames: Record<string, string> = {
-	pregnancy: '妊娠・出産',
-	feeding: '食事',
-	sleep: '健康・病気',
-	health: '健康・病気',
-	development: '発達',
-	safety: '安全・事故防止',
-	'daily-care': '毎日のお世話',
-	play: '遊び・学び',
-	behavior: '行動・心・しつけ',
-	school: '保育園・幼稚園・学校',
-	money: 'お金・制度・手続き',
-	parents: '親の体と心',
-	family: '家族・分担・仕事',
-	goods: 'グッズ・住まい・外出',
-};
 
 const docs = await getCollection('docs');
 const articles = docs
@@ -31,14 +14,10 @@ const articles = docs
 	{
 		articles.map((a) => (
 			<li>
-				<a href={`${base}/${a.id}/`}>{a.data.title}</a>
 				<span class="wiki-meta">
-					{categoryNames[a.id.split('/')[0]] ?? ''}
-					{formatAgeRange(a.data.age_min_months, a.data.age_max_months) &&
-						`　${formatAgeRange(a.data.age_min_months, a.data.age_max_months)}`}
-					{a.data.updated &&
-						`　${a.data.updated.toISOString().slice(0, 10).replaceAll('-', '/')}`}
+					{a.data.updated?.toISOString().slice(0, 10).replaceAll('-', '/') ?? ''}
 				</span>
+				<a href={`${base}/${a.id}/`}>{a.data.title}</a>
 			</li>
 		))
 	}

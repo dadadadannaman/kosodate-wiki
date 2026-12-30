@@ -21,6 +21,10 @@ const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 <script>
 	const btn = document.getElementById('sidebar-toggle');
 	btn?.addEventListener('click', () => {
+		if (window.matchMedia('(max-width: 50rem)').matches) {
+			document.querySelector('.sl-menu-button')?.click();
+			return;
+		}
 		const collapsed = document.body.classList.toggle('sidebar-collapsed');
 		btn.setAttribute('aria-expanded', String(!collapsed));
 	});

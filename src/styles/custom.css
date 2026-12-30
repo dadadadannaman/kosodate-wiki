@@ -397,7 +397,7 @@ header.header site-search kbd {
 }
 
 @media (max-width: 50rem) {
-  #sidebar-toggle {
+  .sl-menu-button {
     display: none !important;
   }
 }

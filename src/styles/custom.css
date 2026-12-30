@@ -404,3 +404,5 @@ header.header site-search kbd {
 
 .wiki-article-list .wiki-meta { margin-left: 0; }
 .sl-anchor-link svg { width: 0.7em; height: 0.7em; }
+.card { position: relative; }
+.card a::after { content: ""; position: absolute; inset: 0; }

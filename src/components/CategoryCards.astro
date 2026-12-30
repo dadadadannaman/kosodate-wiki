@@ -1,0 +1,47 @@
+---
+import { getCollection } from 'astro:content';
+const cats = [
+	{ name: '妊娠・出産', dir: 'pregnancy', desc: '妊婦健診、出産準備、産後の体、手続き。' },
+	{ name: '食事', dir: 'feeding', desc: '授乳、ミルク、離乳食、幼児食、アレルギー。' },
+	{ name: '健康・病気', dir: 'health', desc: '睡眠、発熱、予防接種、健診、受診の目安。' },
+	{ name: '発達', dir: 'development', desc: '月齢の目安、運動、言葉、社会性。' },
+	{ name: '遊び・学び', dir: 'play', desc: '月齢別の遊び、おもちゃ、絵本、外遊び。' },
+	{ name: '行動・心・しつけ', dir: 'behavior', desc: 'イヤイヤ期、きょうだい、友達関係、叱り方。' },
+	{ name: '保育園・幼稚園・学校', dir: 'school', desc: '保活、入園準備、慣らし保育、小1の壁。' },
+	{ name: '親の体と心', dir: 'parents', desc: '産後うつ、睡眠不足、体調回復、相談先。' },
+];
+const docs = await getCollection('docs');
+const count = (dir: string) =>
+	docs.filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index').length;
+---
+
+<div class="card-grid">
+	{
+		cats.map((c) => (
+			<article class="card">
+				<p class="title">
+					{c.name}
+					<span class="wiki-card-count">{count(c.dir)}</span>
+				</p>
+				<div class="body">
+					{c.desc}
+					<br />
+					<a href={`./${c.dir}/`}>記事一覧へ</a>
+				</div>
+			</article>
+		))
+	}
+</div>
+<style>
+	.card-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+		gap: 12px;
+	}
+	.card .title {
+		margin: 0 0 0.4rem;
+	}
+	.card .body {
+		margin: 0;
+	}
+</style>

@@ -475,3 +475,9 @@ header.header site-search kbd {
 }
 .sl-markdown-content th,
 .sl-markdown-content td { padding-inline: 0.75rem; }
+.wiki-card-count {
+  color: #a8adb3;
+  font-weight: 400;
+  font-size: 0.85em;
+  margin-left: 0.5rem;
+}

@@ -3,8 +3,8 @@ title: 子育てwiki
 description: 育児情報を体系的にまとめる、みんなが見られるオープンなデータベース
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
 import RecentArticles from '../../components/RecentArticles.astro';
+import CategoryCards from '../../components/CategoryCards.astro';
 
 <p class="wiki-tagline">困ったときに引ける、出典つきの子育て知識ベース。記事は9本あります。</p>
 
@@ -24,14 +24,5 @@ import RecentArticles from '../../components/RecentArticles.astro';
 
 ## カテゴリ（8分類・案）
 
-<CardGrid>
-	<Card title="妊娠・出産">妊婦健診、出産準備、産後の体、手続き。<br />[記事一覧へ](./pregnancy/)</Card>
-	<Card title="食事">授乳、ミルク、離乳食、幼児食、アレルギー。<br />[記事一覧へ](./feeding/)</Card>
-	<Card title="健康・病気">睡眠、発熱、予防接種、健診、受診の目安。<br />[記事一覧へ](./health/)</Card>
-	<Card title="発達">月齢の目安、運動、言葉、社会性。<br />[記事一覧へ](./development/)</Card>
-	<Card title="遊び・学び">月齢別の遊び、おもちゃ、絵本、外遊び。<br />[記事一覧へ](./play/)</Card>
-	<Card title="行動・心・しつけ">イヤイヤ期、きょうだい、友達関係、叱り方。<br />[記事一覧へ](./behavior/)</Card>
-	<Card title="保育園・幼稚園・学校">保活、入園準備、慣らし保育、小1の壁。<br />[記事一覧へ](./school/)</Card>
-	<Card title="親の体と心">産後うつ、睡眠不足、体調回復、相談先。<br />[記事一覧へ](./parents/)</Card>
-</CardGrid>
+<CategoryCards />
 

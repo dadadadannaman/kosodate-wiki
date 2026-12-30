@@ -18,7 +18,6 @@ export default defineConfig({
 			{ label: '食事', items: [{ slug: 'feeding/weaning-start' }, { slug: 'feeding/weaning-stages' }, { slug: 'feeding/milk-types' }] },
 			{ label: '健康・病気', items: [{ slug: 'health/body-temperature' }, { slug: 'health/vaccination' }, { slug: 'health/emergency-contacts' }, { slug: 'health/online-medical' }, { slug: 'health/baby-illnesses' }] },
 			{ label: '発達', items: [{ autogenerate: { directory: 'development' } }] },
-			{ label: '毎日のお世話', items: [{ autogenerate: { directory: 'daily-care' } }] },
 			{ label: '遊び・学び', items: [{ autogenerate: { directory: 'play' } }] },
 			{ label: '行動・心・しつけ', items: [{ autogenerate: { directory: 'behavior' } }] },
 			{ label: '保育園・幼稚園・学校', items: [{ autogenerate: { directory: 'school' } }] },

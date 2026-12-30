@@ -505,3 +505,5 @@ header.header site-search kbd {
   }
 }
 body { border-top: none; }
+.content-panel:first-of-type { padding-top: 0.5rem; }
+main h1 { margin-top: 0; }

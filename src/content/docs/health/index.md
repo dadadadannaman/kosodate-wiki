@@ -11,6 +11,7 @@ description: 健康・病気の記事一覧（試作）
 
 - [体温について](../body-temperature/)
 - [予防接種の種類と時期](../vaccination/)
+- [緊急時の連絡先](../emergency-contacts/)
 
 ## 置く予定のテーマ
 

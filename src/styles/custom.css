@@ -448,3 +448,5 @@ header.header site-search kbd {
   width: 100%;
   border-bottom: 1px solid #e2e4e7;
 }
+.sidebar-content summary .large,
+.sidebar-content a { font-weight: 400; }

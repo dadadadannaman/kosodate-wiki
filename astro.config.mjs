@@ -15,7 +15,7 @@ export default defineConfig({
 			locales: { root: { label: '日本語', lang: 'ja' } },
 			sidebar: [
 			{ label: '妊娠・出産', items: [{ autogenerate: { directory: 'pregnancy' } }] },
-			{ label: '食事', items: [{ slug: 'feeding/weaning-start' }] },
+			{ label: '食事', items: [{ slug: 'feeding/weaning-start' }, { slug: 'feeding/weaning-stages' }] },
 			{ label: '健康・病気', items: [{ slug: 'health/body-temperature' }, { slug: 'health/vaccination' }] },
 			{ label: '発達', items: [{ autogenerate: { directory: 'development' } }] },
 			{ label: '毎日のお世話', items: [{ autogenerate: { directory: 'daily-care' } }] },

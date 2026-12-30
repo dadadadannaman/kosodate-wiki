@@ -2,10 +2,10 @@
 sidebar:
   hidden: true
 title: 発達
-description: 発達の記事一覧（試作）
+description: 発達の記事一覧
 ---
 
-> 試作ページです。記事はまだありません。
+記事はまだありません。
 
 ## 置く予定のテーマ
 

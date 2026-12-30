@@ -2,10 +2,9 @@
 sidebar:
   hidden: true
 title: 食事
-description: 食事の記事一覧（試作）
+description: 食事の記事一覧
 ---
 
-> 試作ページです。
 
 ## 記事
 

@@ -2,10 +2,10 @@
 sidebar:
   hidden: true
 title: 妊娠・出産
-description: 妊娠・出産の記事一覧（試作）
+description: 妊娠・出産の記事一覧
 ---
 
-> 試作ページです。記事はまだありません。
+記事はまだありません。
 
 ## 置く予定のテーマ
 

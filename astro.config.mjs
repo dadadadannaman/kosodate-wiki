@@ -7,7 +7,7 @@ export default defineConfig({
 	base: '/kosodate-wiki',
 	integrations: [
 		starlight({
-			title: '子育てwiki（試作）',
+			title: '子育てwiki',
 			customCss: ['./src/styles/custom.css'],
 			tableOfContents: false,
 			components: { SiteTitle: './src/components/SiteTitle.astro', Search: './src/components/Search.astro', PageTitle: './src/components/PageTitle.astro' },

@@ -2,10 +2,9 @@
 sidebar:
   hidden: true
 title: 健康・病気
-description: 健康・病気の記事一覧（試作）
+description: 健康・病気の記事一覧
 ---
 
-> 試作ページです。
 
 ## 記事
 

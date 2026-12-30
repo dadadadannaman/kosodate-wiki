@@ -2,10 +2,10 @@
 sidebar:
   hidden: true
 title: 遊び・学び
-description: 遊び・学びの記事一覧（試作）
+description: 遊び・学びの記事一覧
 ---
 
-> 試作ページです。記事はまだありません。
+記事はまだありません。
 
 ## 置く予定のテーマ
 

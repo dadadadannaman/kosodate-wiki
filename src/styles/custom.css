@@ -338,3 +338,37 @@ header.header {
   flex: 1;
   min-width: 0;
 }
+
+header.header .header {
+  grid-template-columns: auto 1fr auto;
+}
+
+header.header site-search {
+  justify-self: end;
+}
+
+header.header site-search button[data-open-modal] {
+  background: #ffffff;
+  border: 1px solid #e2e4e7;
+  border-radius: 8px;
+  color: #717780;
+  min-width: 220px;
+  justify-content: flex-start;
+}
+
+header.header site-search button[data-open-modal]:hover {
+  border-color: #c6ccd1;
+  color: #20252b;
+}
+
+header.header site-search kbd {
+  background: #ffffff;
+  border: 1px solid #e2e4e7;
+  color: #717780;
+}
+
+@media (max-width: 50rem) {
+  header.header site-search button[data-open-modal] {
+    min-width: 0;
+  }
+}

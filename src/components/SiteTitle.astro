@@ -24,6 +24,14 @@ const { siteTitle, siteTitleHref } = Astro.locals.starlightRoute;
 		const collapsed = document.body.classList.toggle('sidebar-collapsed');
 		btn.setAttribute('aria-expanded', String(!collapsed));
 	});
+
+	document.addEventListener('keydown', (e) => {
+		const target = e.target as HTMLElement;
+		if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey) return;
+		if (target.closest('input, textarea, select, [contenteditable]')) return;
+		e.preventDefault();
+		document.querySelector<HTMLButtonElement>('site-search button[data-open-modal]')?.click();
+	});
 </script>
 
 <style>

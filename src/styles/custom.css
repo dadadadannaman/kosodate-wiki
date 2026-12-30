@@ -420,3 +420,13 @@ header.header site-search kbd {
   header.header .header { grid-template-columns: auto 1fr; }
   header.header .right-group { display: none; }
 }
+@media (max-width: 50rem) {
+  header.header .right-group { display: none !important; }
+  .sl-markdown-content table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .sl-markdown-content th,
+  .sl-markdown-content td { min-width: 7.5rem; }
+}

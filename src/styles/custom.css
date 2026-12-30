@@ -434,3 +434,4 @@ header.header site-search kbd {
   header.header .header { grid-template-columns: auto 1fr !important; }
   header.header .wiki-search { margin-left: auto !important; }
 }
+.sidebar-content summary .large { font-weight: 500; }

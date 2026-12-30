@@ -314,3 +314,27 @@ header.header {
     padding-inline-start: 0;
   }
 }
+
+.wiki-article-list {
+  list-style: none;
+  margin: 0 0 1.6rem;
+  padding: 0;
+}
+
+.wiki-article-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  padding: 0.45rem 0.2rem;
+  border-bottom: 1px solid #e2e4e7;
+  line-height: 1.6;
+}
+
+.wiki-article-list li:first-child {
+  border-top: 1px solid #e2e4e7;
+}
+
+.wiki-article-list a {
+  flex: 1;
+  min-width: 0;
+}

@@ -1,41 +1,41 @@
 ---
 import { getCollection } from 'astro:content';
-
-interface Props {
-	category?: string;
-}
-
+const { dir } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const targetCategory =
-	Astro.props.category ?? Astro.locals.starlightRoute.id.split('/')[0];
-
-const docs = await getCollection('docs');
-const articles = docs
-	.filter((d) => d.id.startsWith(`${targetCategory}/`) && !d.id.endsWith('/index'))
-	.sort((a, b) => {
-		const dateDiff =
-			(b.data.updated?.getTime() ?? 0) - (a.data.updated?.getTime() ?? 0);
-		return dateDiff !== 0
-			? dateDiff
-			: a.data.title.localeCompare(b.data.title, 'ja');
-	});
+const docs = (await getCollection('docs'))
+	.filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index')
+	.sort((a, b) => a.data.title.localeCompare(b.data.title, 'ja'));
 ---
 
 {
-	articles.length > 0 ? (
-		<ul class="wiki-article-list">
-			{articles.map((a) => (
-				<li>
-					<a href={`${base}/${a.id}/`}>{a.data.title}</a>
-					{a.data.updated && (
-						<span class="wiki-meta">
-							{a.data.updated.toISOString().slice(0, 10).replaceAll('-', '/')}
-						</span>
-					)}
-				</li>
+	docs.length ? (
+		<div class="wiki-article-rows">
+			{docs.map((d) => (
+				<a class="wiki-article-row" href={`${base}/${d.id}/`}>
+					{d.data.title}
+				</a>
 			))}
-		</ul>
+		</div>
 	) : (
 		<p>記事はまだありません。</p>
 	)
 }
+<style>
+	.wiki-article-rows {
+		display: flex;
+		flex-direction: column;
+	}
+	.wiki-article-row {
+		display: block;
+		padding: 0.7rem 0.2rem;
+		border-bottom: 1px solid #e2e4e7;
+		color: #20252b;
+		text-decoration: none;
+	}
+	.wiki-article-row:first-child {
+		border-top: 1px solid #e2e4e7;
+	}
+	.wiki-article-row:hover {
+		background: #fafafa;
+	}
+</style>

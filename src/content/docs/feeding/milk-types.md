@@ -7,7 +7,6 @@ description: 育児用ミルク・液体ミルク・アレルギー用・フォ�
 ---
 
 - **対象**: ミルクを選ぶ保護者
-- **最終確認日**: 2026-12-31
 - **出典**: [授乳・離乳の支援ガイド（2019年3月、こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)／価格は下記の確認日・販売店の表示
 
 ## 結論

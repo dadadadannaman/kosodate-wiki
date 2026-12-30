@@ -7,7 +7,6 @@ description: マタニティブルーズとの違い、症状、相談先と産�
 ---
 
 - **対象**: 出産後の母親と、そのパートナー・家族
-- **最終確認日**: 2026-12-31
 - **出典**: [産後うつの症状とは（ワキタ産婦人科）](https://wakita-sanfujinka.com/blog/postpartum-depression-symptoms)／[産後うつとは（femnote）](https://fem-tech.co.jp/articles/ninkatsu/postpartum/postpartum-depression/)
 
 ## 結論

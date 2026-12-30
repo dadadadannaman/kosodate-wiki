@@ -7,7 +7,6 @@ description: 開始時期の目安と、最初の進め方
 ---
 
 - **対象**: 生後4〜6か月頃の子どもの保護者
-- **最終確認日**: 2026-12-30
 - **出典**: [授乳・離乳の支援ガイド（2019年3月、こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)
 
 ## 結論

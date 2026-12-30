@@ -1,7 +1,7 @@
 ---
 title: ベビーカーの種類（A型・B型）
 description: A型・B型の違い、対象月齢、選ぶときに見る項目
-updated: 2026-12-31T07:48:00+09:00
+updated: 2026-12-31T07:48:00Z
 age_min_months: 0
 age_max_months: 48
 ---

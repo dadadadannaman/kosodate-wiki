@@ -18,3 +18,9 @@ sidebar:
 
 - 緊急時はこのサイトより先に、かかりつけ医や自治体・公的機関の案内を確認してください
 - 自治体ごとに異なる制度は、住んでいる自治体の公式情報を確認してください
+
+## GitHub
+
+このサイトの記事はGitHubで公開しています。
+
+- [dadadadannaman/kosodate-wiki](https://github.com/dadadadannaman/kosodate-wiki)

@@ -9,6 +9,8 @@ export const collections = {
 		schema: docsSchema({
 			extend: z.object({
 				updated: z.coerce.date().optional(),
+				age_min_months: z.number().int().min(0).optional(),
+				age_max_months: z.number().int().min(0).optional(),
 			}),
 		}),
 	}),

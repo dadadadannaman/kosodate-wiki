@@ -1,0 +1,16 @@
+---
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+import { formatAgeRange } from '../lib/age';
+const { entry } = Astro.locals.starlightRoute;
+const age = formatAgeRange(entry.data.age_min_months, entry.data.age_max_months);
+---
+
+<Default />
+{age && <p class="wiki-age">対象月齢: {age}</p>}
+<style>
+	.wiki-age {
+		margin-top: 0.25rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+</style>

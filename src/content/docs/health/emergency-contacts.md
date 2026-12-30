@@ -1,6 +1,8 @@
 ---
 title: 緊急時の連絡先
 updated: 2026-12-31
+age_min_months: 0
+age_max_months: 180
 description: 119・#8000・#7119・中毒110番の使い分け（沖縄県の番号含む）
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: 赤ちゃんが注意する病気
 updated: 2026-12-31
+age_min_months: 0
+age_max_months: 72
 description: ノロウイルス・RSウイルス・突発性発疹・手足口病など、乳幼児に多い感染症の症状と受診の目安
 ---
 

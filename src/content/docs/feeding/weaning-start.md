@@ -1,6 +1,8 @@
 ---
 title: 離乳食はいつから始めるか
 updated: 2026-12-30
+age_min_months: 4
+age_max_months: 12
 description: 開始時期の目安と、最初の進め方
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: ミルクの種類と価格
 updated: 2026-12-31
+age_min_months: 0
+age_max_months: 24
 description: 育児用ミルク・液体ミルク・アレルギー用・フォローアップミルクの違いと大缶の価格目安
 ---
 

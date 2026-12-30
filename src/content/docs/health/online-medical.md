@@ -1,6 +1,8 @@
 ---
 title: オンライン診療
 updated: 2026-12-31
+age_min_months: 0
+age_max_months: 180
 description: 沖縄の夜間小児オンライン診療と全国サービスの時間・料金
 ---
 

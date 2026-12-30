@@ -1,6 +1,8 @@
 ---
 title: 予防接種の種類と時期
 updated: 2026-12-30
+age_min_months: 0
+age_max_months: 192
 description: 定期接種の種類・回数と、月齢ごとの標準的な接種時期
 ---
 

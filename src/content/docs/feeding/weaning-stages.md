@@ -1,6 +1,8 @@
 ---
 title: 離乳食の時期（ごっくん期・もぐもぐ期・かみかみ期・ぱくぱく期）
 updated: 2026-12-31
+age_min_months: 5
+age_max_months: 18
 description: 4つの時期の月齢・回数・固さ・食べ方の目安
 ---
 

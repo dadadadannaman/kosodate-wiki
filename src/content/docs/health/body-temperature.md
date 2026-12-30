@@ -1,6 +1,8 @@
 ---
 title: 体温について
 updated: 2026-12-30
+age_min_months: 0
+age_max_months: 144
 description: 赤ちゃんの月齢ごとの平熱の目安と、発熱時の受診の目安
 ---
 

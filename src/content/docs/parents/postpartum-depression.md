@@ -1,6 +1,8 @@
 ---
 title: 産後うつ
 updated: 2026-12-31
+age_min_months: 0
+age_max_months: 12
 description: マタニティブルーズとの違い、症状、相談先と産後ケア
 ---
 

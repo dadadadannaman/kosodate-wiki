@@ -495,3 +495,12 @@ header.header site-search kbd {
 .sidebar-content { font-size: 0.9rem; }
 .sl-markdown-content ul,
 .sl-markdown-content ol { padding-inline-start: 1.4rem; }
+@media (max-width: 50rem) {
+  header.header { position: relative; }
+  header.header .wiki-search {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}

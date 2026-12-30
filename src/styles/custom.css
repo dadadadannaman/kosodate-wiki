@@ -507,3 +507,5 @@ header.header site-search kbd {
 body { border-top: none; }
 .content-panel:first-of-type { padding-top: 0.5rem; }
 main h1 { margin-top: 0; }
+.sl-markdown-content .wiki-list,
+.sl-markdown-content .wiki-article-list { padding-inline-start: 0; }

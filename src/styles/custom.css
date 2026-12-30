@@ -484,3 +484,11 @@ header.header site-search kbd {
 .sl-markdown-content ul,
 .sl-markdown-content ol { padding-inline-start: 1rem; }
 .wiki-article-list { padding-inline-start: 0; }
+.wiki-heading-row {
+  border-bottom: 1px solid #e2e4e7;
+  padding-bottom: 8px;
+}
+.wiki-heading-row h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}

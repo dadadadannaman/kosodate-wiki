@@ -409,3 +409,8 @@ header.header site-search kbd {
 .wiki-heading-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
 .wiki-heading-row h2 { margin: 0; }
 .wiki-heading-row a { white-space: nowrap; font-size: 0.9rem; }
+@media (max-width: 50rem) {
+  .sl-markdown-content h2 { margin-top: 1.2rem; margin-bottom: 0.5rem; }
+  .sl-markdown-content h3 { margin-top: 1rem; margin-bottom: 0.4rem; }
+  .wiki-heading-row { margin-top: 1.2rem; margin-bottom: 0.5rem; }
+}

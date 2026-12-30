@@ -304,3 +304,13 @@ header.header {
 .sl-markdown-content h2 {
   margin-top: 1.8rem;
 }
+
+@media (min-width: 50rem) {
+  body.sidebar-collapsed .sidebar-pane {
+    display: none;
+  }
+
+  body.sidebar-collapsed .main-frame {
+    padding-inline-start: 0;
+  }
+}

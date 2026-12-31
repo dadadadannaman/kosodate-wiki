@@ -530,3 +530,8 @@ main h1 { margin-top: 0; }
 .wiki-article-list .wiki-meta { flex: none; }
 .wiki-article-list li { line-height: 1.45; padding-top: 0.5rem; padding-bottom: 0.55rem; }
 .wiki-article-list .wiki-meta, .wiki-article-list a { line-height: 1.45; }
+.sl-heading-wrapper.level-h2 > h2 { margin-top: 0; }
+.sl-markdown-content :not(h1,h2,h3,h4,h5,h6,.sl-heading-wrapper) + .sl-heading-wrapper { margin-top: var(--sl-content-gap-y); }
+@media (max-width: 50rem) {
+  .sl-markdown-content :not(h1,h2,h3,h4,h5,h6,.sl-heading-wrapper) + .sl-heading-wrapper { margin-top: 1.2rem; }
+}

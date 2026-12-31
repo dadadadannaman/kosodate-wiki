@@ -4,8 +4,38 @@ import { formatAgeRange } from '../lib/age';
 const { entry } = Astro.locals.starlightRoute;
 const age = formatAgeRange(entry.data.age_min_months, entry.data.age_max_months);
 const updated = entry.data.updated?.toISOString().slice(0, 10);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const cats: Record<string, string> = {
+	pregnancy: '妊娠・出産',
+	feeding: '食事',
+	health: '健康・病気',
+	development: '発達',
+	play: '遊び・学び',
+	behavior: '行動・心・しつけ',
+	school: '保育園・幼稚園・学校',
+	parents: '親の体と心',
+	knowhow: 'ノウハウ',
+	meta: 'このwikiについて',
+};
+const parts = entry.id.split('/');
+const catDir = parts.length > 1 ? parts[0] : null;
+const catName = catDir ? cats[catDir] : null;
+const isHome = entry.id === 'index';
+const isCatIndex = parts.length === 2 && parts[1] === 'index';
 ---
-
+{!isHome && (
+	<nav class="wiki-breadcrumb" aria-label="パンくずリスト">
+		<a href={`${base}/`}>ホーム</a>
+		{catName && !isCatIndex && (
+			<>
+				<span class="wiki-breadcrumb-sep">›</span>
+				<a href={`${base}/${catDir}/`}>{catName}</a>
+			</>
+		)}
+		<span class="wiki-breadcrumb-sep">›</span>
+		<span aria-current="page">{entry.data.title}</span>
+	</nav>
+)}
 <Default />
 {(age || updated) && (
 	<p class="wiki-age">
@@ -15,6 +45,25 @@ const updated = entry.data.updated?.toISOString().slice(0, 10);
 	</p>
 )}
 <style>
+	.wiki-breadcrumb {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.35rem;
+		margin-bottom: 0.5rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+	.wiki-breadcrumb a {
+		color: var(--sl-color-gray-3);
+		text-decoration: none;
+	}
+	.wiki-breadcrumb a:hover {
+		text-decoration: underline;
+	}
+	.wiki-breadcrumb-sep {
+		color: var(--sl-color-gray-4);
+	}
 	.wiki-age {
 		margin-top: 0.35rem; margin-bottom: 0;
 		font-size: var(--sl-text-sm);

@@ -22,7 +22,7 @@ export default defineConfig({
 			{ label: '遊び・学び', collapsed: true, items: [{ autogenerate: { directory: 'play' } }] },
 			{ label: '行動・心・しつけ', collapsed: true, items: [{ autogenerate: { directory: 'behavior' } }] },
 			{ label: '保育園・幼稚園・学校', collapsed: true, items: [{ autogenerate: { directory: 'school' } }] },
-			{ label: '親の体と心', collapsed: true, items: [{ slug: 'parents/postpartum-depression' }, { slug: 'parents/postpartum-period' }, { slug: 'parents/support-systems' }] },
+			{ label: '親の体と心', collapsed: true, items: [{ slug: 'parents/postpartum-depression' }, { slug: 'parents/postpartum-period' }, { slug: 'parents/support-systems' }, { slug: 'parents/parenting-books' }] },
 			{ label: 'ノウハウ', collapsed: true, items: [{ autogenerate: { directory: 'knowhow' } }] },
 			],
 		}),

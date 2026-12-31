@@ -1,31 +1,30 @@
 ---
-import MobileMenuFooter from '@astrojs/starlight/components/MobileMenuFooter.astro';
-import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
-import SidebarSublist from './SidebarSublist.astro';
-
-const { sidebar } = Astro.locals.starlightRoute;
+import Default from '@astrojs/starlight/components/Sidebar.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<SidebarPersister><SidebarSublist sublist={sidebar} /></SidebarPersister>
-
-<div class="md:sl-hidden"><MobileMenuFooter /></div>
-
-<script>
-	// 現在のページを含むグループは永続化状態に関わらず常に開く
-	document
-		.querySelectorAll<HTMLDetailsElement>('#starlight__sidebar details[data-has-current="true"]')
-		.forEach((details) => {
-			details.open = true;
+<Default><slot /></Default>
+<script define:vars={{ base }}>
+	const dirs = {
+		'妊娠・出産': 'pregnancy',
+		'食事': 'feeding',
+		'健康・病気': 'health',
+		'発達': 'development',
+		'遊び・学び': 'play',
+		'行動・心・しつけ': 'behavior',
+		'保育園・幼稚園・学校': 'school',
+		'親の体と心': 'parents',
+		'ノウハウ': 'knowhow',
+	};
+	document.querySelectorAll('.sidebar-content summary').forEach((summary) => {
+		const label = summary.querySelector('.group-label .large')?.textContent?.trim();
+		const dir = label && dirs[label];
+		if (!dir) return;
+		summary.addEventListener('click', (e) => {
+			// 右端の矢印（caret）クリックは開閉のまま、ラベル部分はカテゴリページへ
+			if (e.target.closest('.caret')) return;
+			e.preventDefault();
+			location.href = `${base}/${dir}/`;
 		});
-
-	// 大カテゴリリンクをクリックしたときはトグルを閉じずに開いたままページ遷移する
-	document
-		.querySelectorAll<HTMLAnchorElement>('#starlight__sidebar summary a.group-link')
-		.forEach((link) => {
-			link.addEventListener('click', (e) => {
-				e.stopPropagation();
-				const details = link.closest('details');
-				if (details) details.open = true;
-			});
-		});
+	});
 </script>

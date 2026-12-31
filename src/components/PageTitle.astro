@@ -20,12 +20,12 @@ const cats: Record<string, string> = {
 const parts = entry.id.split('/');
 const catDir = parts.length > 1 ? parts[0] : null;
 const catName = catDir ? cats[catDir] : null;
-const isHome = entry.id === 'index';
+const isHome = entry.id === '' || entry.id === 'index';
 const isCatIndex = parts.length === 2 && parts[1] === 'index';
 ---
 {!isHome && (
 	<nav class="wiki-breadcrumb" aria-label="パンくずリスト">
-		<a href={`${base}/`}>ホーム</a>
+		<a href={`${base}/`}>子育てwiki</a>
 		{catName && !isCatIndex && (
 			<>
 				<span class="wiki-breadcrumb-sep">›</span>

@@ -4,7 +4,14 @@ const { dir } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const docs = (await getCollection('docs'))
 	.filter((d) => d.id.startsWith(dir + '/') && d.id !== dir + '/index')
-	.sort((a, b) => a.data.title.localeCompare(b.data.title, 'ja'));
+	.sort(
+		(a, b) =>
+			(a.data.age_min_months ?? Number.MAX_SAFE_INTEGER) -
+				(b.data.age_min_months ?? Number.MAX_SAFE_INTEGER) ||
+			(a.data.age_max_months ?? Number.MAX_SAFE_INTEGER) -
+				(b.data.age_max_months ?? Number.MAX_SAFE_INTEGER) ||
+			a.data.title.localeCompare(b.data.title, 'ja'),
+	);
 ---
 
 {

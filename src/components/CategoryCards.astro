@@ -21,12 +21,9 @@ const count = (dir: string) =>
 		cats.map((c) => (
 			<article class="card">
 				<p class="title">
-					{c.name}
+					<a href={`./${c.dir}/`}>{c.name}</a>
 					<span class="wiki-card-count">{count(c.dir)}</span>
 				</p>
-				<div class="body">
-					<a href={`./${c.dir}/`}>記事一覧へ</a>
-				</div>
 			</article>
 		))
 	}
@@ -38,7 +35,11 @@ const count = (dir: string) =>
 		gap: 8px;
 	}
 	.card .title {
-		margin: 0 0 0.4rem;
+		margin: 0;
+	}
+	.card .title a {
+		font-size: inherit;
+		color: inherit;
 	}
 	.card .body {
 		margin: 0;

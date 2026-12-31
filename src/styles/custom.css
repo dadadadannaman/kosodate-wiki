@@ -522,7 +522,6 @@ main h1 { margin-top: 0; }
     right: 0;
     z-index: 100;
   }
-  body { padding-top: var(--sl-nav-height, 4rem); }
 }
 @media (max-width: 50rem) {
   header.header { position: fixed !important; }

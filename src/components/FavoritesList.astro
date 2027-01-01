@@ -4,16 +4,28 @@ import { getCollection } from 'astro:content';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const { limit } = Astro.props;
 const docs = await getCollection('docs');
-const dates: Record<string, string> = {};
+const cats: Record<string, string> = {
+	pregnancy: '妊娠・出産',
+	feeding: '食事',
+	health: '健康・病気',
+	development: '発達',
+	play: '遊び・学び',
+	behavior: '行動・心・しつけ',
+	school: '保育園・幼稚園・学校',
+	parents: '親の体と心',
+	knowhow: 'ノウハウ',
+};
+const categories: Record<string, string> = {};
 for (const d of docs) {
-	if (d.data.updated) dates[`${base}/${d.id}/`] = d.data.updated.toISOString().slice(0, 10).replaceAll('-', '/');
+	const dir = d.id.split('/')[0];
+	if (cats[dir]) categories[`${base}/${d.id}/`] = cats[dir];
 }
 ---
 <div class="wiki-panel wiki-favorites-panel" data-fav-limit={limit}>
 	<ul class="wiki-article-list wiki-favorites-list"></ul>
 	<p class="wiki-favorites-empty" hidden>お気に入りはまだありません。各記事のタイトル横のブックマークアイコンで追加できます。</p>
 </div>
-<script define:vars={{ dates }}>
+<script define:vars={{ categories }}>
 	const FAV_KEY = 'kosodate-wiki-favorites';
 	const loadFavs = () => {
 		try { return JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); } catch { return []; }
@@ -30,7 +42,7 @@ for (const d of docs) {
 			const li = document.createElement('li');
 			const meta = document.createElement('span');
 			meta.className = 'wiki-meta';
-			meta.textContent = dates[fav.path] || '';
+			meta.textContent = categories[fav.path] || '';
 			const a = document.createElement('a');
 			a.href = fav.path;
 			a.textContent = fav.title;

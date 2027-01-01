@@ -546,3 +546,5 @@ main h1 { margin-top: 0; }
 .wiki-list li { border-bottom: 1px solid #e2e4e7; }
 .wiki-article-list li:first-child,
 .wiki-list li:first-child { border-top: 1px solid #e2e4e7; }
+.sl-markdown-content .card a,
+.sl-markdown-content .card .title a { text-decoration: none !important; }

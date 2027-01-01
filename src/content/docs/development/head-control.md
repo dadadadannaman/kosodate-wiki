@@ -57,3 +57,4 @@ age_max_months: 8
 
 - [首すわりはいつ？5か月・6か月でまだのときの原因と相談の目安（いわた脳神経外科クリニック）](https://cliniciwata.com/2026/12/09/10636/)
 - [赤ちゃんの首すわりはいつ？（みてねコールドクター）](https://calldoctor.jp/medical-articles/article/617/)
+- [令和5年乳幼児身体発育調査（こども家庭庁）](https://www.cfa.go.jp/policies/boshihoken/r5-nyuuyoujityousa)

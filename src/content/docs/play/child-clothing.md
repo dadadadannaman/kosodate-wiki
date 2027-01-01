@@ -57,3 +57,4 @@ age_max_months: 72
 
 - [ベビー服のサイズ表｜ミキハウス](https://www.mikihouse.co.jp/pages/baby-size)
 - [子ども服のひも・フードの事故を防ぐ](https://baby-popo.com/column/kids-clothing-cords-hood-safety)
+- [Vol.600 子ども服、安全性を意識して選んでいますか?（消費者庁）](https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20220818/)

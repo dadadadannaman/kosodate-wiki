@@ -51,3 +51,5 @@ age_max_months: 216
 - [子どもの「叱り方」、どうすれば伝わるの?（幼児教育を科学する）](https://www.youji-kyouiku.com/articles/how-to-scold)
 - [Spanking and child outcomes: Old controversies and new meta-analyses（PubMed）](https://pubmed.ncbi.nlm.nih.gov/27055181/)
 - [「体罰はどんな状況でも絶対ダメなのか？」大規模研究が投げかける疑問（StartHome）](https://home.kingsoft.jp:443/news/amusing/nazology/164333.html?from=recent_v2_amusing)
+- [Effective Discipline to Raise Healthy Children（米国小児科学会、Pediatrics 2018）](https://doi.org/10.1542/peds.2018-3112)
+- [Ending corporal punishment of children（WHO）](https://www.who.int/teams/social-determinants-of-health/violence-prevention/ending-corporal-punishment-of-children)

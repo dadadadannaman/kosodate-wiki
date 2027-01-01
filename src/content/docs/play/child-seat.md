@@ -56,3 +56,5 @@ age_max_months: 144
 
 - [チャイルドシートの選び方と適合｜R129とR44・ISOFIX・使用義務](https://tekigou.com/car/child-seat)
 - [チャイルドシートのおすすめの選び方](https://car-life-lab.com/recommended-how-to-choose-2/)
+- [子供を守るチャイルドシート（警察庁）](https://www.npa.go.jp/bureau/traffic/anzen/childseat.html)
+- [チャイルドシート使用状況全国調査（2025）（警察庁・JAF）](https://jaf.or.jp/-/media/1/2590/2610/2639/2653/4426/crsdata_2025.pdf)

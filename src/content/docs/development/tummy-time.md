@@ -47,3 +47,4 @@ age_max_months: 12
 ## 出典
 
 - [WHO 5歳未満の身体活動・座位・睡眠ガイドライン（2019年）](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)／[米国小児科学会（AAP）Back to Sleep, Tummy to Play](https://www.childrensmedgroup.org/Back-to-Sleep-Tummy-to-Play)
+- [Back to Sleep, Tummy to Play（米国小児科学会 HealthyChildren.org）](https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/back-to-sleep-tummy-to-play.aspx)

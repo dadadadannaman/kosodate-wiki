@@ -60,3 +60,4 @@ age_max_months: 36
 
 - [知育玩具0歳向けおすすめ｜月齢別の選び方と発達に合う遊び方](https://toshigoro.com/chiiku-omocha-0sai)
 - [0〜2歳の知育玩具の選び方](https://www.gakudo-kuchikomi.com/guide/goods/0-2sai-chiiku-omocha)
+- [令和5年乳幼児身体発育調査（こども家庭庁）](https://www.cfa.go.jp/policies/boshihoken/r5-nyuuyoujityousa)

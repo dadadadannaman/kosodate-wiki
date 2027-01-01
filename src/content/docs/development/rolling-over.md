@@ -64,3 +64,5 @@ age_max_months: 12
 
 - [寝返り・ハイハイをしない:目安の幅と相談する時期（Hiroshi）](https://hiroshi.dad/kosodate/hattatsu/negaeri-haihai/)
 - [寝返りはいつから？事故防止やサポート方法（LITALICO発達ナビ）](https://h-navi.jp/column/article/35030038)
+- [Vol.607 就寝時の窒息事故に気を付けましょう（消費者庁）](https://www.pf.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20221028/index.html)
+- [令和5年乳幼児身体発育調査（こども家庭庁）](https://www.cfa.go.jp/policies/boshihoken/r5-nyuuyoujityousa)

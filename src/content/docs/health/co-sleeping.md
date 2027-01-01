@@ -61,3 +61,5 @@ age_max_months: 12
 
 - [赤ちゃんの添い寝は危ない?安全な寝かせ方と寝室の温度（Hiroshi）](https://hiroshi.dad/kosodate/anzen/soine/)
 - [赤ちゃんとの添い寝は安全？リスクを下げる方法（Swaddle）](https://heyswaddle.com/ja/articles/co-sleeping)
+- [赤ちゃんが安全に眠れるように（こども家庭庁）](https://www.cfa.go.jp/policies/boshihoken/kenkou/sids)
+- [Sleep-Related Infant Deaths: Updated 2022 Recommendations（米国小児科学会）](https://publications.aap.org/pediatrics/article/150/1/e2022057990/188304/Sleep-Related-Infant-Deaths-Updated-2022)

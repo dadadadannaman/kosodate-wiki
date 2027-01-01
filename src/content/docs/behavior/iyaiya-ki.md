@@ -52,3 +52,4 @@ age_max_months: 48
 
 - [イヤイヤ期の対応｜1〜3歳の原因と年齢別の関わり方・乗り切り方](https://kosodate-club.net/childcare/nursing/iyaiya-ki-taiou/)
 - [イヤイヤ期はいつから？対応のコツと関わり方を小児科看護師が解説](https://pediatricsns.com/terrible-twos-tantrums/)
+- [保育所保育指針（厚生労働省告示）](https://www.mhlw.go.jp/web/t_doc?dataId=00010450)

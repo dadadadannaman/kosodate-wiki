@@ -55,3 +55,4 @@ age_max_months: 72
 
 - [赤ちゃんの歯磨きはいつから？成長段階別のやり方・仕上げ磨き・フッ素の使い方（best choice 歯科 byGMO）](https://bc-dental.ekiten.jp/article/column/baby-toothbrushing/)
 - [赤ちゃんの歯みがきはいつから？歯が生える前からの月齢別のやり方と歯ブラシ選び（ワイズ歯科）](https://ys-komakikyosei.com/kids/baby-brushing/)
+- [4学会合同のフッ化物配合歯磨剤の推奨される利用方法（2023）](https://www.hozon.or.jp/member/statement/file/method_20230101.pdf)

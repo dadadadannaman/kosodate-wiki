@@ -56,3 +56,4 @@ age_max_months: 72
 
 - [食品安全委員会「アレルゲンを含む食品」解説資料](https://www.fsc.go.jp/foodsafetyinfo_map/allergen.data/Allergy_kaisetsushiryo_R8_06.pdf)
 - [食物アレルギーガイド ── 安全な食材導入と緊急対応](https://komorebi-red.vercel.app/learn/food-allergy-guide)
+- [食物アレルギーに関連する食品表示に関する調査研究事業 報告書（消費者庁）](https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/assets/food_labeling_cms204_241031_1.pdf)

@@ -1,6 +1,7 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
 import { execSync } from 'node:child_process';
+import Breadcrumb from './Breadcrumb.astro';
 const { entry } = Astro.locals.starlightRoute;
 let updated = entry.data.updated?.toISOString().slice(0, 10);
 try {
@@ -9,20 +10,19 @@ try {
 } catch {}
 const editUrl = `https://github.com/dadadadannaman/kosodate-wiki/edit/main/${entry.filePath}`;
 ---
-<div class="wiki-footer-row">
-	{updated && <span>最終更新: {updated}</span>}
-	<a href={editUrl} target="_blank" rel="noopener noreferrer">このページを編集</a>
+<div class="wiki-footer-band">
+	<Breadcrumb />
+	<div class="wiki-footer-row">
+		{updated && <span>最終更新: {updated}</span>}
+		<a href={editUrl} target="_blank" rel="noopener noreferrer">このページを編集</a>
+	</div>
 </div>
 <Default />
 <style>
 	:global(footer.sl-flex) {
 		display: none;
 	}
-	.wiki-footer-row {
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-		gap: 1rem;
+	.wiki-footer-band {
 		margin-top: 2rem;
 		margin-inline: calc(-1 * var(--sl-content-pad-x, 1rem));
 		margin-bottom: -1rem;
@@ -31,5 +31,12 @@ const editUrl = `https://github.com/dadadadannaman/kosodate-wiki/edit/main/${ent
 		box-shadow: 0 100vh 0 #f0f2f4;
 		font-size: var(--sl-text-sm);
 		color: var(--sl-color-gray-3);
+	}
+	.wiki-footer-row {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 1rem;
+		margin-top: 0.5rem;
 	}
 </style>

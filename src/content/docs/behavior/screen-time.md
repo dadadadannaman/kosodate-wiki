@@ -31,5 +31,6 @@ WHOのすすめは、2歳未満は見せない、2〜4歳は1日1時間までで
 
 ## 出典
 
+- [WHO Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age（WHO、2019）](https://apps.who.int/iris/handle/10665/311664)
 - [子どものスクリーンタイムは何時間まで？年齢別の目安と各国のルール（ドンドンパーク）](https://dongdongpark.com/ja/topic/kids-screen-time)
 - [子どものスクリーンタイム 各国の目安を比較（ドンドンパーク）](https://dongdongpark.com/ja/topic/kids-screen-time/guidelines-by-country)

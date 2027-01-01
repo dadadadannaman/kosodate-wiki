@@ -5,11 +5,20 @@ const items = [
 	['9-11', '9〜11か月'], ['1', '1歳'], ['2', '2歳'], ['3', '3歳以上'],
 ];
 ---
-<div class="wiki-age-filter">
-	{items.map(([slug, label]) => <a class="wiki-age-chip" href={`${base}/age/${slug}/`}>{label}</a>)}
+<div class="wiki-age-filter" data-base={base}>
+	<select id="wiki-age-select" aria-label="月齢を選ぶ">
+		<option value="">月齢を選ぶ</option>
+		{items.map(([slug, label]) => <option value={slug}>{label}</option>)}
+	</select>
 </div>
+<script>
+	const wrap = document.querySelector('.wiki-age-filter') as HTMLElement;
+	const select = document.getElementById('wiki-age-select') as HTMLSelectElement;
+	select.addEventListener('change', () => {
+		if (select.value) location.href = `${wrap.dataset.base}/age/${select.value}/`;
+	});
+</script>
 <style>
-	.wiki-age-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0 1rem}
-	.wiki-age-chip{padding:.4rem .9rem;border:1px solid #d6dae0;border-radius:999px;color:#20252b;text-decoration:none;font-size:.92rem;background:#fff}
-	.wiki-age-chip:hover{background:#f3f4f5}
+	.wiki-age-filter{margin:.5rem 0 1rem}
+	#wiki-age-select{font:inherit;font-size:.95rem;color:#20252b;background:#fff;border:1px solid #d6dae0;border-radius:8px;padding:.45rem .7rem;max-width:100%}
 </style>

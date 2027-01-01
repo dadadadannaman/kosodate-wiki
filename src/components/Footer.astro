@@ -1,0 +1,14 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+const { entry } = Astro.locals.starlightRoute;
+const updated = entry.data.updated?.toISOString().slice(0, 10);
+---
+{updated && <p class="wiki-updated">最終更新: {updated}</p>}
+<Default />
+<style>
+	.wiki-updated {
+		margin-top: 2rem;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+</style>

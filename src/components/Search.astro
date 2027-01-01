@@ -17,7 +17,8 @@ const base = import.meta.env.BASE_URL;
 	const wrap = document.querySelector('.wiki-search') as HTMLElement;
 	const input = document.getElementById('wiki-search-input') as HTMLInputElement;
 	const results = document.getElementById('wiki-search-results') as HTMLElement;
-	const base = wrap.dataset.base || '/';
+	const rawBase = wrap.dataset.base || '/';
+	const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
 	let pagefind: any = null;
 	let timer: ReturnType<typeof setTimeout>;
 

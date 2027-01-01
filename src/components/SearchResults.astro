@@ -1,0 +1,44 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+<div class="wiki-search-page" data-base={base}>
+	<p class="wiki-search-query" id="wiki-search-query"></p>
+	<div id="wiki-search-page-results"><p>検索中です。</p></div>
+</div>
+<script>
+	const wrap = document.querySelector('.wiki-search-page') as HTMLElement;
+	const rawBase = wrap.dataset.base || '/';
+	const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+	const q = new URLSearchParams(location.search).get('q')?.trim() ?? '';
+	const queryEl = document.getElementById('wiki-search-query') as HTMLElement;
+	const resultsEl = document.getElementById('wiki-search-page-results') as HTMLElement;
+	if (!q) {
+		queryEl.textContent = '検索ワードがありません。';
+		resultsEl.innerHTML = '';
+	} else {
+		queryEl.textContent = `「${q}」の検索結果`;
+		(async () => {
+			try {
+				const pf = await import(/* @vite-ignore */ `${base}pagefind/pagefind.js`);
+				await pf.init();
+				const search = await pf.search(q);
+				const items = await Promise.all(search.results.map((r: any) => r.data()));
+				if (!items.length) {
+					resultsEl.innerHTML = '<p>見つかりませんでした。</p>';
+					return;
+				}
+				resultsEl.innerHTML = items.map((it: any) =>
+					`<a class="wiki-search-page-item" href="${it.url}"><span class="wiki-search-page-title">${it.meta?.title ?? it.url}</span><span class="wiki-search-page-excerpt">${it.excerpt ?? ''}</span></a>`
+				).join('');
+			} catch {
+				resultsEl.innerHTML = '<p>検索できませんでした。</p>';
+			}
+		})();
+	}
+</script>
+<style>
+	.wiki-search-query{color:#6b7280;font-size:.92rem}
+	:global(.wiki-search-page-item){display:block;padding:.7rem .2rem;border-bottom:1px solid #e2e4e7;text-decoration:none}
+	:global(.wiki-search-page-title){display:block;font-weight:600;color:#20252b}
+	:global(.wiki-search-page-excerpt){display:block;color:#717780;font-size:.88rem;line-height:1.6;margin-top:.2rem}
+</style>

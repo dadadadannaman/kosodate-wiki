@@ -61,6 +61,14 @@ const base = import.meta.env.BASE_URL;
 		}, 200);
 	});
 
+	input.addEventListener('keydown', (e) => {
+		if (e.key !== 'Enter') return;
+		const q = input.value.trim();
+		if (!q) return;
+		e.preventDefault();
+		location.href = `${base}search/?q=${encodeURIComponent(q)}`;
+	});
+
 	document.addEventListener('click', (e) => {
 		if (!wrap.contains(e.target as Node)) results.hidden = true;
 	});

@@ -27,4 +27,15 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 			location.href = `${base}/${dir}/`;
 		});
 	});
+	// お気に入りの件数をサイドバーに表示
+	try {
+		const favs = JSON.parse(localStorage.getItem('kosodate-wiki-favorites') || '[]');
+		if (favs.length) {
+			document.querySelectorAll('.sidebar-content a').forEach((a) => {
+				if (a.getAttribute('href')?.endsWith('/favorites/') && a.textContent?.trim() === 'お気に入り') {
+					a.textContent = `お気に入り（${favs.length}）`;
+				}
+			});
+		}
+	} catch {}
 </script>

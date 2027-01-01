@@ -5,6 +5,7 @@ description: 育児情報を体系的にまとめる、みんなが見られる�
 
 import RecentArticles from '../../components/RecentArticles.astro';
 import CategoryCards from '../../components/CategoryCards.astro';
+import FavoritesList from '../../components/FavoritesList.astro';
 
 <p class="wiki-tagline">困ったときに引ける、出典つきの子育て知識ベース。</p>
 
@@ -16,6 +17,10 @@ import CategoryCards from '../../components/CategoryCards.astro';
 		<li>発熱・誤飲などの緊急時は、かかりつけ医や自治体・公的機関の案内を先に確認してください。</li>
 	</ul>
 </div>
+
+<div class="wiki-heading-row"><h2 id="お気に入り">お気に入り</h2><a href="./favorites/">すべて表示</a></div>
+
+<FavoritesList limit={5} />
 
 <div class="wiki-heading-row"><h2 id="最近の更新">最近の更新</h2><a href="./recent/">全て表示</a></div>
 

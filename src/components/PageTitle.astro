@@ -37,12 +37,22 @@ const isCatIndex = parts.length === 2 && parts[1] === 'index';
 )}
 <div class="wiki-title-row">
 	<Default />
-	<button type="button" class="wiki-copy-link" aria-label="このページのリンクをコピー">
-		<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-		<span class="wiki-copy-link-label">リンクをコピー</span>
-	</button>
+	{!isHome && entry.id !== 'favorites' && (
+		<span class="wiki-title-icons">
+			<button type="button" class="wiki-icon-btn wiki-copy-link" aria-label="このページのリンクをコピー" title="リンクをコピー">
+				<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+			</button>
+			<button type="button" class="wiki-icon-btn wiki-bookmark" aria-label="お気に入りに追加" title="お気に入り" aria-pressed="false" data-title={entry.data.title}>
+				<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+			</button>
+		</span>
+	)}
 </div>
 <script>
+	const FAV_KEY = 'kosodate-wiki-favorites';
+	const loadFavs = () => {
+		try { return JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); } catch { return []; }
+	};
 	document.querySelectorAll('.wiki-copy-link').forEach((btn) => {
 		btn.addEventListener('click', async () => {
 			const url = location.origin + location.pathname;
@@ -56,12 +66,31 @@ const isCatIndex = parts.length === 2 && parts[1] === 'index';
 				document.execCommand('copy');
 				ta.remove();
 			}
-			const label = btn.querySelector('.wiki-copy-link-label');
-			if (label) {
-				const orig = label.textContent;
-				label.textContent = 'コピーしました';
-				setTimeout(() => { label.textContent = orig; }, 1600);
-			}
+			const toast = document.createElement('div');
+			toast.className = 'wiki-toast';
+			toast.textContent = 'リンクをコピーしました';
+			document.body.appendChild(toast);
+			setTimeout(() => toast.remove(), 2000);
+		});
+	});
+	document.querySelectorAll('.wiki-bookmark').forEach((btn) => {
+		const path = location.pathname;
+		const sync = () => {
+			const saved = loadFavs().some((f) => f.path === path);
+			btn.classList.toggle('is-saved', saved);
+			btn.setAttribute('aria-pressed', String(saved));
+			btn.setAttribute('aria-label', saved ? 'お気に入りから外す' : 'お気に入りに追加');
+			const svg = btn.querySelector('svg');
+			if (svg) svg.setAttribute('fill', saved ? 'currentColor' : 'none');
+		};
+		sync();
+		btn.addEventListener('click', () => {
+			const favs = loadFavs();
+			const i = favs.findIndex((f) => f.path === path);
+			if (i >= 0) favs.splice(i, 1);
+			else favs.unshift({ path, title: btn.dataset.title || document.title });
+			localStorage.setItem(FAV_KEY, JSON.stringify(favs));
+			sync();
 		});
 	});
 </script>
@@ -73,26 +102,47 @@ const isCatIndex = parts.length === 2 && parts[1] === 'index';
 <style>
 	.wiki-title-row {
 		display: flex;
+		justify-content: space-between;
 		align-items: center;
-		gap: 0.75rem;
-		flex-wrap: wrap;
+		gap: 8px;
 	}
-	.wiki-copy-link {
+	.wiki-toast {
+		position: fixed;
+		bottom: 20px;
+		left: 50%;
+		transform: translateX(-50%);
+		background: #242b31;
+		color: white;
+		padding: 8px 16px;
+		border-radius: 7px;
+		z-index: 100;
+		font-size: 13px;
+	}
+	.wiki-title-icons {
 		display: inline-flex;
 		align-items: center;
-		gap: 0.3rem;
+		gap: 6px;
 		flex: none;
-		padding: 0.25rem 0.5rem;
-		border: 1px solid var(--sl-color-gray-5);
-		border-radius: 0.375rem;
+	}
+	.wiki-icon-btn {
+		display: grid;
+		place-items: center;
+		width: 28px;
+		height: 28px;
+		padding: 0;
+		border: none;
 		background: transparent;
 		color: var(--sl-color-gray-3);
-		font-size: var(--sl-text-sm);
 		cursor: pointer;
+		border-radius: 5px;
+		flex: none;
 	}
-	.wiki-copy-link:hover {
+	.wiki-icon-btn:hover {
+		background: var(--sl-color-gray-6, #f0f2f4);
 		color: var(--sl-color-text);
-		border-color: var(--sl-color-gray-4);
+	}
+	.wiki-bookmark.is-saved {
+		color: var(--sl-color-text-accent, #306182);
 	}
 	.wiki-breadcrumb {
 		display: flex;

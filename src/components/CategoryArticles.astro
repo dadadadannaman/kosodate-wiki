@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { formatAgeRange } from '../lib/age';
 const { dir } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const docs = (await getCollection('docs'))
@@ -19,7 +20,12 @@ const docs = (await getCollection('docs'))
 		<div class="wiki-article-rows">
 			{docs.map((d) => (
 				<a class="wiki-article-row" href={`${base}/${d.id}/`}>
-					{d.data.title}
+					<span class="wiki-article-title">{d.data.title}</span>
+					{formatAgeRange(d.data.age_min_months, d.data.age_max_months) && (
+						<span class="wiki-article-age">
+							{formatAgeRange(d.data.age_min_months, d.data.age_max_months)}
+						</span>
+					)}
 				</a>
 			))}
 		</div>
@@ -33,7 +39,10 @@ const docs = (await getCollection('docs'))
 		flex-direction: column;
 	}
 	.wiki-article-row {
-		display: block;
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 0.75rem;
 		padding: 0.45rem 0.2rem;
 		border-bottom: 1px solid #e2e4e7;
 		color: #20252b;
@@ -41,6 +50,12 @@ const docs = (await getCollection('docs'))
 	}
 	.wiki-article-row:first-child {
 		border-top: 1px solid #e2e4e7;
+	}
+	.wiki-article-age {
+		flex-shrink: 0;
+		color: #6b7280;
+		font-size: 0.8rem;
+		white-space: nowrap;
 	}
 	.wiki-article-row:hover {
 		background: #fafafa;

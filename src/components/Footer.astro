@@ -1,12 +1,25 @@
 ---
 import Default from '@astrojs/starlight/components/Footer.astro';
+import { execSync } from 'node:child_process';
 const { entry } = Astro.locals.starlightRoute;
-const updated = entry.data.updated?.toISOString().slice(0, 10);
+let updated = entry.data.updated?.toISOString().slice(0, 10);
+try {
+	const gitDate = execSync(`git log -1 --format=%cs -- "${entry.filePath}"`, { encoding: 'utf8' }).trim();
+	if (/^\d{4}-\d{2}-\d{2}$/.test(gitDate)) updated = gitDate;
+} catch {}
+const editUrl = `https://github.com/dadadadannaman/kosodate-wiki/edit/main/${entry.filePath}`;
 ---
-{updated && <p class="wiki-updated">最終更新: {updated}</p>}
+<div class="wiki-footer-row">
+	{updated && <span>最終更新: {updated}</span>}
+	<a href={editUrl} target="_blank" rel="noopener noreferrer">このページを編集</a>
+</div>
 <Default />
 <style>
-	.wiki-updated {
+	.wiki-footer-row {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 1rem;
 		margin-top: 2rem;
 		font-size: var(--sl-text-sm);
 		color: var(--sl-color-gray-3);

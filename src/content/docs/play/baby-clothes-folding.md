@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 36
 ---
 
-- **対象**: 0〜3歳の子どもの保護者
-- **出典**: [ベビー服の収納アイデア（おうち家事ノート）](https://ouchikaji.com/kosodate/baby-fuku-shuno/)、[赤ちゃんの服のたたみ方で育児がラクに（OYUZURI-CLOSET）](https://baby-oyuzuri.com/tatamikata/)、[赤ちゃんの衣類・おもちゃ収納術（たまひよSHOP）](https://shop.benesse.ne.jp/tamahiyo/ft_babyroom/report2/)
+## 概要
+
+短肌着・コンビ肌着・ロンパース・カバーオール・ズボン・Tシャツの畳み方と、引き出しに立てて収納する方法について記述しています。
+
+対象は0〜3歳の子どもの保護者です。
 
 ## 結論
 
@@ -70,3 +73,9 @@ age_max_months: 36
 - 家族で「ロンパースは左の引き出し」のような置き場所のルールを共有すると、誰が畳んでも同じ状態を保てます
 
 服の種類とサイズの目安は[子どもの服装（サイズ・素材・安全）](/kosodate-wiki/play/child-clothing/)にまとめています。
+
+## 出典
+
+- [ベビー服の収納アイデア（おうち家事ノート）](https://ouchikaji.com/kosodate/baby-fuku-shuno/)
+- [赤ちゃんの服のたたみ方で育児がラクに（OYUZURI-CLOSET）](https://baby-oyuzuri.com/tatamikata/)
+- [赤ちゃんの衣類・おもちゃ収納術（たまひよSHOP）](https://shop.benesse.ne.jp/tamahiyo/ft_babyroom/report2/)

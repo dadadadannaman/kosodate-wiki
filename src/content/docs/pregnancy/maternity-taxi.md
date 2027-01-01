@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 0
 ---
 
-- **対象**: 妊娠中の人と家族
-- **出典**: [陣痛タクシーの予約方法とおすすめサービス（ヒロクリニック）](https://www.hiro-clinic.or.jp/nipt/reservation-methods-and-recommended-services-for-labor-taxis/)
+## 概要
+
+事前登録して陣痛・破水時に産院まで送ってもらうタクシーの仕組みについて記述しています。
+
+対象は妊娠中の人と家族です。
 
 ## 結論
 
@@ -42,3 +45,7 @@ age_max_months: 0
 - 激しい痛みや大量の出血など、緊急だと感じたら119番に通報する
 - 妊婦タクシーがない地域では、近くのタクシー会社に事前登録を受け付けてもらえる場合や、自治体のタクシー券・助成がある場合がある。産院や自治体に確認する
 - 登録時に、対象地域、料金体系、破水時の清掃料の有無を確認しておく
+
+## 出典
+
+- [陣痛タクシーの予約方法とおすすめサービス（ヒロクリニック）](https://www.hiro-clinic.or.jp/nipt/reservation-methods-and-recommended-services-for-labor-taxis/)

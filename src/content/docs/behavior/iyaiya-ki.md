@@ -6,8 +6,11 @@ age_min_months: 12
 age_max_months: 48
 ---
 
-- **対象**: 1〜4歳の子どもの保護者
-- **出典**: [イヤイヤ期の対応｜1〜3歳の原因と年齢別の関わり方・乗り切り方](https://kosodate-club.net/childcare/nursing/iyaiya-ki-taiou/)、[イヤイヤ期はいつから？対応のコツと関わり方を小児科看護師が解説](https://pediatricsns.com/terrible-twos-tantrums/)
+## 概要
+
+1歳半〜3歳ごろの自己主張の強まり（イヤイヤ期）の時期、背景、関わり方について記述しています。
+
+対象は1〜4歳の子どもの保護者です。
 
 ## 結論
 
@@ -45,3 +48,8 @@ age_max_months: 48
 - 名前を呼んでも振り向きにくい、目が合いにくいと感じる
 - 言葉の遅れなど、発達面で気になることが重なる
 - 保護者が気持ちに余裕を持てない日が続いている
+
+## 出典
+
+- [イヤイヤ期の対応｜1〜3歳の原因と年齢別の関わり方・乗り切り方](https://kosodate-club.net/childcare/nursing/iyaiya-ki-taiou/)
+- [イヤイヤ期はいつから？対応のコツと関わり方を小児科看護師が解説](https://pediatricsns.com/terrible-twos-tantrums/)

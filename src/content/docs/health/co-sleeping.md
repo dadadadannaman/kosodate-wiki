@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 12
 ---
 
-- **対象**: 0〜1歳の子どもの保護者
-- **出典**: [赤ちゃんの添い寝は危ない?安全な寝かせ方と寝室の温度（Hiroshi）](https://hiroshi.dad/kosodate/anzen/soine/)、[赤ちゃんとの添い寝は安全？リスクを下げる方法（Swaddle）](https://heyswaddle.com/ja/articles/co-sleeping)
+## 概要
+
+赤ちゃんと大人と同じ布団・ベッドで寝る添い寝のリスクと、同室で別の寝床にする安全な寝かせ方について記述しています。
+
+対象は0〜1歳の子どもの保護者です。
 
 ## 用語の整理
 
@@ -54,3 +57,8 @@ age_max_months: 12
 - 枕・シーツ・毛布を赤ちゃんから離す。大人の寝具は腰の高さまでにして、自分は1枚多く着る
 - 赤ちゃんをおくるみで包まない。体に合ったベビー用スリーピングバッグのほうが安全です
 - 壁とベッドの隙間、ベッドから落ちる位置に赤ちゃんを置かない
+
+## 出典
+
+- [赤ちゃんの添い寝は危ない?安全な寝かせ方と寝室の温度（Hiroshi）](https://hiroshi.dad/kosodate/anzen/soine/)
+- [赤ちゃんとの添い寝は安全？リスクを下げる方法（Swaddle）](https://heyswaddle.com/ja/articles/co-sleeping)

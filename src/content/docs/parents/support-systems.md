@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 216
 ---
 
-- **対象**: 妊娠中から高校生年代までの子どもの保護者
-- **出典**: [かんぽ生命「児童手当は何歳まで？」](https://www.jp-life.japanpost.jp/column/childcare/jido-teate.html)、[産休・育休中のお金](https://theworkgym.com/ja/shiken/sankyu-ikukyu/)
+## 概要
+
+児童手当、出産育児一時金、出産手当金、育児休業給付、産後ケアなどについて記述しています。
+
+対象は妊娠中から高校生年代までの子どもの保護者です。
 
 制度は改正されることがあります。金額と条件は申請前に自治体・勤務先・加入している健康保険で確認してください。自治体独自の制度（医療費助成、産後ケア、出産祝い金など）は地域で大きく異なります。
 
@@ -56,3 +59,8 @@ age_max_months: 216
 
 - 多くの制度は申請しないと受け取れません。出生届（14日以内）と児童手当（15日以内）は期限が早いです
 - 制度の対象かどうかは、所得、加入している保険、雇用形態で変わります。個人事業主・フリーランスは雇用保険の育児休業給付の対象外です
+
+## 出典
+
+- [かんぽ生命「児童手当は何歳まで？」](https://www.jp-life.japanpost.jp/column/childcare/jido-teate.html)
+- [産休・育休中のお金](https://theworkgym.com/ja/shiken/sankyu-ikukyu/)

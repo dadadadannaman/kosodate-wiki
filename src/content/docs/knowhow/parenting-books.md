@@ -6,7 +6,9 @@ age_min_months: 0
 age_max_months: 144
 ---
 
-出典: [丸善ジュンク堂書店「子育て・育児本のおすすめランキング」](https://www.maruzenjunkudo.co.jp/blogs/article/202410-04-1)、[Shelfy「子育てのベストセラー本」](https://shelf-y.com/list/143)、[オウチーク！「育児本ベストセラー10冊」](https://ouchi-iku.com/ikujisyo-meityo/)
+## 概要
+
+長く読まれている育児書・子育て本を目的別に集めた一覧について記述しています。
 
 ## 選び方
 
@@ -35,3 +37,9 @@ age_max_months: 144
 
 - ランキングや部数は出典サイトの記載に基づきます。評価は読む人によって分かれます
 - 本の内容をこのwikiに転載せず、要約と出典で扱います
+
+## 出典
+
+- [丸善ジュンク堂書店「子育て・育児本のおすすめランキング」](https://www.maruzenjunkudo.co.jp/blogs/article/202410-04-1)
+- [Shelfy「子育てのベストセラー本」](https://shelf-y.com/list/143)
+- [オウチーク！「育児本ベストセラー10冊」](https://ouchi-iku.com/ikujisyo-meityo/)

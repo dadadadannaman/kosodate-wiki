@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 72
 ---
 
-- **対象**: 乳幼児の保護者
-- **出典**: [食品安全委員会「アレルゲンを含む食品」解説資料](https://www.fsc.go.jp/foodsafetyinfo_map/allergen.data/Allergy_kaisetsushiryo_R8_06.pdf)、[食物アレルギーガイド ── 安全な食材導入と緊急対応](https://komorebi-red.vercel.app/learn/food-allergy-guide)
+## 概要
+
+食物アレルギーの原因食物、症状、発症予防（早期摂取とスキンケア）、受診の目安について記述しています。
+
+対象は乳幼児の保護者です。
 
 ## 結論
 
@@ -49,3 +52,8 @@ age_max_months: 72
 - 呼吸の苦しさ、ゼーゼー、繰り返す嘔吐、ぐったりする、顔色が悪いなどの症状が複数出たら、アナフィラキシーの可能性があるため、すぐに救急車（119）を呼んでください
 - じんましんなど皮膚だけの軽い症状でも、初めての食材で出た場合は小児科に相談を
 - エピペン（アドレナリン自己注射）を処方されている場合は、医師の指示どおりに使用し、使用後は必ず救急を受診してください
+
+## 出典
+
+- [食品安全委員会「アレルゲンを含む食品」解説資料](https://www.fsc.go.jp/foodsafetyinfo_map/allergen.data/Allergy_kaisetsushiryo_R8_06.pdf)
+- [食物アレルギーガイド ── 安全な食材導入と緊急対応](https://komorebi-red.vercel.app/learn/food-allergy-guide)

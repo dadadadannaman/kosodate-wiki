@@ -6,7 +6,9 @@ age_min_months: 0
 age_max_months: 24
 ---
 
-出典: [おはママ「ネントレ徹底解説」](https://ohamama.jp/posts/baby-sleep-training-guide/)、[Hello Little Human「Sleep training」](https://hellolittlehuman.com/guides/sleep-training/)
+## 概要
+
+寝んトレの開始時期、主な方法、根拠と注意点について記述しています。
 
 ## 結論
 
@@ -50,3 +52,8 @@ age_max_months: 24
 - 就寝・起床時刻をそろえ、就寝は18時〜20時台を目安にします
 - 方法を日替わりで変えず、家族全員で同じ対応にします
 - 泣き方が普段と違う、長く続く場合は様子を確認してください
+
+## 出典
+
+- [おはママ「ネントレ徹底解説」](https://ohamama.jp/posts/baby-sleep-training-guide/)
+- [Hello Little Human「Sleep training」](https://hellolittlehuman.com/guides/sleep-training/)

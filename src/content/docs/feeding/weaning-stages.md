@@ -6,8 +6,11 @@ age_max_months: 18
 description: 4つの時期の月齢・回数・固さ・食べ方の目安
 ---
 
-- **対象**: 離乳食を進める保護者
-- **出典**: [授乳・離乳の支援ガイド（2019年3月、こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)／[月齢別離乳食のすすめ方（高岡市）](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/10/4/3600.html)
+## 概要
+
+4つの時期の月齢・回数・固さ・食べ方の目安について記述しています。
+
+対象は離乳食を進める保護者です。
 
 ## 結論
 
@@ -58,3 +61,8 @@ description: 4つの時期の月齢・回数・固さ・食べ方の目安
 
 - 食物アレルギーが疑われる症状が見られた場合は、自己判断で対応せず、医師の診断に基づいて進めます。
 - 適当な体重増加が見られない場合は、医師に相談します。
+
+## 出典
+
+- [授乳・離乳の支援ガイド（2019年3月
+- こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)／[月齢別離乳食のすすめ方（高岡市）](https://www.city.takaoka.toyama.jp/soshiki/kenkozoshinka/3/10/4/3600.html)

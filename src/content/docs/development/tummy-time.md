@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 12
 ---
 
-- **対象**: 0歳の赤ちゃんの保護者
-- **出典**: [WHO 5歳未満の身体活動・座位・睡眠ガイドライン（2019年）](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)／[米国小児科学会（AAP）Back to Sleep, Tummy to Play](https://www.childrensmedgroup.org/Back-to-Sleep-Tummy-to-Play)
+## 概要
+
+いつから、何分、やり方と注意点について記述しています。
+
+対象は0歳の赤ちゃんの保護者です。
 
 ## 結論
 
@@ -41,3 +44,7 @@ age_max_months: 12
 ## 期待できること
 
 首・背中・腕の力を使う動きで、運動発達や頭の形の偏りが起こりにくくなることとの関連が報告されています。ただし根拠の質は高くないと評価されており、頭の変形を必ず防げるものではありません。
+
+## 出典
+
+- [WHO 5歳未満の身体活動・座位・睡眠ガイドライン（2019年）](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)／[米国小児科学会（AAP）Back to Sleep, Tummy to Play](https://www.childrensmedgroup.org/Back-to-Sleep-Tummy-to-Play)

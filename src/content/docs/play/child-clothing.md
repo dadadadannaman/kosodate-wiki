@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 72
 ---
 
-- **対象**: 0〜6歳の子どもの保護者
-- **出典**: [ベビー服のサイズ表｜ミキハウス](https://www.mikihouse.co.jp/pages/baby-size)、[子ども服のひも・フードの事故を防ぐ](https://baby-popo.com/column/kids-clothing-cords-hood-safety)
+## 概要
+
+ベビー服のサイズの見方、月齢別の服の形、素材と季節の目安、ひも・フードの安全について記述しています。
+
+対象は0〜6歳の子どもの保護者です。
 
 ## 結論
 
@@ -50,3 +53,8 @@ age_max_months: 72
 - 家にある服も確認し、危ないひもは抜くか縫い付けます
 - 保育園・幼稚園によってはフード付きの服を禁止しているところがあるため、園の決まりを先に確認します
 - 大きすぎる服は袖や裾がもたついて動きにくく、引っかかる原因にもなります。羽織るものは普段のサイズか1サイズ上が目安です
+
+## 出典
+
+- [ベビー服のサイズ表｜ミキハウス](https://www.mikihouse.co.jp/pages/baby-size)
+- [子ども服のひも・フードの事故を防ぐ](https://baby-popo.com/column/kids-clothing-cords-hood-safety)

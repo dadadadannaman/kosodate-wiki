@@ -6,8 +6,11 @@ age_max_months: 180
 description: 沖縄の夜間小児オンライン診療と全国サービスの時間・料金
 ---
 
-- **対象**: 夜間・休日に子どもの受診を考える保護者
-- **出典**: [沖縄県「沖縄県医師会小児の夜間オンライン診療サービス」](https://www.pref.okinawa.lg.jp/iryokenko/iryo/1005227/1041063.html)／各サービスの公式案内（下記）
+## 概要
+
+沖縄の夜間小児オンライン診療と全国サービスの時間・料金について記述しています。
+
+対象は夜間・休日に子どもの受診を考える保護者です。
 
 ## 結論
 
@@ -33,7 +36,6 @@ description: 沖縄の夜間小児オンライン診療と全国サービスの�
 - 年末年始（12月31日〜1月3日）は9:00〜13:00と18:00〜22:00の案内があります。
 - 問い合わせ: AMT東京芝クリニック 03-5422-1178
 
-出典: [HELPOドクター 沖縄ご利用ガイド](https://healthcare-tech.co.jp/service/helpo-doctor/starter-guide-okinawa)
 
 ## 全国の主なサービス
 
@@ -48,7 +50,6 @@ description: 沖縄の夜間小児オンライン診療と全国サービスの�
 | おうち病院 | 朝6:00〜深夜0:00 | 診療手数料1,100円 | 提携薬局8,200以上、自宅配送900円 |
 | SOKUYAKU | 医療機関による | システム利用料275円 | 診療から服薬指導・薬の配送まで |
 
-出典: [あんよ 沖縄](https://www.annyo.jp/lp-rain/okinawa/)／[オンライン診療アプリ7選の比較](https://www.human-soar.com/method/dx/online-medical-consultation-apps-comparison/)／[オンライン診療のおすすめサービス8選](https://gmo-clinic-map.com/column/telemedicine-list/)
 
 ## 使い方の流れ
 
@@ -66,3 +67,7 @@ description: 沖縄の夜間小児オンライン診療と全国サービスの�
 ## 親の実例
 
 （まだありません。経験談は一般論と分けてここに書きます。）
+
+## 出典
+
+- [あんよ 沖縄](https://www.annyo.jp/lp-rain/okinawa/)／[オンライン診療アプリ7選の比較](https://www.human-soar.com/method/dx/online-medical-consultation-apps-comparison/)／[オンライン診療のおすすめサービス8選](https://gmo-clinic-map.com/column/telemedicine-list/)

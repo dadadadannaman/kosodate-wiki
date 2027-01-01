@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 0
 ---
 
-- **対象**: 妊娠中の人と家族
-- **出典**: [前期破水とは？破水の種類と対応（ミネルバクリニック）](https://minerva-clinic.or.jp/column/pregnancy/premature-rupture-of-water/)／[破水から出産までの時間と対応（ヒロクリニック）](https://www.hiro-clinic.or.jp/nipt/water-breaking-to-delivery-time/)
+## 概要
+
+破水の種類（前期・早期・適時、高位・低位）と、破水したときの対応について記述しています。
+
+対象は妊娠中の人と家族です。
 
 ## 結論
 
@@ -56,3 +59,7 @@ age_max_months: 0
 ## その後の経過
 
 妊娠37週以降の前期破水では、多くは24時間以内に陣痛が始まります。陣痛が始まらなければ分娩誘発が提案されます。37週未満では週数によって対応が変わり、感染や赤ちゃんの異常がなければ入院して妊娠の継続をめざすことがあります。
+
+## 出典
+
+- [前期破水とは？破水の種類と対応（ミネルバクリニック）](https://minerva-clinic.or.jp/column/pregnancy/premature-rupture-of-water/)／[破水から出産までの時間と対応（ヒロクリニック）](https://www.hiro-clinic.or.jp/nipt/water-breaking-to-delivery-time/)

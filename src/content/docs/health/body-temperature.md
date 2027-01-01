@@ -6,8 +6,11 @@ age_max_months: 144
 description: 赤ちゃんの月齢ごとの平熱の目安と、発熱時の受診の目安
 ---
 
-- **対象**: 0〜3歳頃の子どもの保護者
-- **出典**: 下の「出典」を参照
+## 概要
+
+赤ちゃんの月齢ごとの平熱の目安と、発熱時の受診の目安について記述しています。
+
+対象は0〜3歳頃の子どもの保護者です。
 
 ## 結論
 
@@ -52,3 +55,7 @@ description: 赤ちゃんの月齢ごとの平熱の目安と、発熱時の受�
 - [小児科医から伝えたい お子さまの対処法（発熱について）](https://s3.ap-northeast-1.amazonaws.com/the-kindest.com-public/webdatas/uTwwQCocWdvOLC9XjWBYIbkWs3oRpkpZ48mIuW5y.pdf)
 - [生後3か月未満の赤ちゃんの発熱（恵比寿こどもクリニック、日本小児科学会「こどもの救急」を出典として明記）](https://ebisukodomo.jp/fever-under-3-months)
 - [こどもの発熱（ハリーこどもクリニック）](https://harichildrenclinic.com/child-fever/)
+
+## 出典
+
+- 下の「出典」を参照

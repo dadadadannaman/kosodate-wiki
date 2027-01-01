@@ -6,8 +6,11 @@ age_max_months: 72
 description: ノロウイルス・RSウイルス・突発性発疹・手足口病など、乳幼児に多い感染症の症状と受診の目安
 ---
 
-- **対象**: 乳幼児の保護者
-- **出典**: [小児一般（西諫早のんのこ小児科クリニック）](https://nonnoko-kids.com/pediatric/)／[小児の感染症（なかむらチャイルドクリニック）](https://nakamura-child.com/infection.html)／[冬の胃腸炎（恵比寿こどもクリニック）](https://ebisukodomo.jp/winter-gastro)
+## 概要
+
+ノロウイルス・RSウイルス・突発性発疹・手足口病など、乳幼児に多い感染症の症状と受診の目安について記述しています。
+
+対象は乳幼児の保護者です。
 
 ## 結論
 
@@ -68,3 +71,7 @@ description: ノロウイルス・RSウイルス・突発性発疹・手足口�
 ## 親の実例
 
 （まだありません。経験談は一般論と分けてここに書きます。）
+
+## 出典
+
+- [小児一般（西諫早のんのこ小児科クリニック）](https://nonnoko-kids.com/pediatric/)／[小児の感染症（なかむらチャイルドクリニック）](https://nakamura-child.com/infection.html)／[冬の胃腸炎（恵比寿こどもクリニック）](https://ebisukodomo.jp/winter-gastro)

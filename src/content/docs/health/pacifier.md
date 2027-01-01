@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 30
 ---
 
-- **対象**: 0〜2歳半の子どもの保護者
-- **出典**: [おしゃぶりはいつまで？いつから？歯並びへの影響と卒業の進め方](https://matsuura-dent.com/column/baby-pacifier/)、[おしゃぶりはいつから？卒業時期・デメリット・選び方](https://bebicia.com/blogs/pedia/pacifier)
+## 概要
+
+おしゃぶりの開始時期、やめる時期、サイズと交換の目安、使い方の注意について記述しています。
+
+対象は0〜2歳半の子どもの保護者です。
 
 ## 結論
 
@@ -50,3 +53,8 @@ age_max_months: 30
 - 赤ちゃんが寝入ったら外します
 - ホルダーやクリップは大人が見ているときだけにし、寝ているときや目を離すときは外します（ひもによる事故防止）
 - 保護者の目の届く範囲で使います
+
+## 出典
+
+- [おしゃぶりはいつまで？いつから？歯並びへの影響と卒業の進め方](https://matsuura-dent.com/column/baby-pacifier/)
+- [おしゃぶりはいつから？卒業時期・デメリット・選び方](https://bebicia.com/blogs/pedia/pacifier)

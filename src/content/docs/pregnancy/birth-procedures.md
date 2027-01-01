@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 2
 ---
 
-- **対象**: 出産を控えた保護者、生まれたばかりの赤ちゃんの保護者
-- **出典**: [神戸市：出生届](https://www.city.kobe.lg.jp/a53715/kurashi/registration/koseki/04_shussei.html)、[子どもが生まれたときの手続き一覧と期限](https://play-tools.com/tetsuzuki/birth)
+## 概要
+
+出生届、児童手当、健康保険、医療費助成、出産育児一時金など、赤ちゃんが生まれたときの手続きと期限について記述しています。
+
+対象は出産を控えた保護者、生まれたばかりの赤ちゃんの保護者です。
 
 ## 結論
 
@@ -51,3 +54,8 @@ age_max_months: 2
 ## 注意
 
 窓口や持ち物、医療費助成の内容は市区町村や加入する健康保険によって異なります。提出前に、住んでいる市区町村の公式サイトで最終確認をしてください。
+
+## 出典
+
+- [神戸市：出生届](https://www.city.kobe.lg.jp/a53715/kurashi/registration/koseki/04_shussei.html)
+- [子どもが生まれたときの手続き一覧と期限](https://play-tools.com/tetsuzuki/birth)

@@ -6,8 +6,11 @@ age_max_months: 24
 description: 育児用ミルク・液体ミルク・アレルギー用・フォローアップミルクの違いと大缶の価格目安
 ---
 
-- **対象**: ミルクを選ぶ保護者
-- **出典**: [授乳・離乳の支援ガイド（2019年3月、こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)／価格は下記の確認日・販売店の表示
+## 概要
+
+育児用ミルク・液体ミルク・アレルギー用・フォローアップミルクの違いと大缶の価格目安について記述しています。
+
+対象はミルクを選ぶ保護者です。
 
 ## 結論
 
@@ -58,3 +61,8 @@ description: 育児用ミルク・液体ミルク・アレルギー用・フォ�
 
 - 湿疹、血便、嘔吐などアレルギーが疑われる症状がある場合は、小児科で相談してからミルクを選びます。
 - 体重の増えが思わしくない場合は、健診や小児科で相談します。
+
+## 出典
+
+- [授乳・離乳の支援ガイド（2019年3月
+- こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)／価格は下記の確認日・販売店の表示

@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 36
 ---
 
-- **対象**: 0〜3歳の子どもの保護者
-- **出典**: [知育玩具0歳向けおすすめ｜月齢別の選び方と発達に合う遊び方](https://toshigoro.com/chiiku-omocha-0sai)、[0〜2歳の知育玩具の選び方](https://www.gakudo-kuchikomi.com/guide/goods/0-2sai-chiiku-omocha)
+## 概要
+
+0歳から2歳までの月齢・発達段階に合うおもちゃの目安と、安全面の確認ポイントについて記述しています。
+
+対象は0〜3歳の子どもの保護者です。
 
 ## 結論
 
@@ -53,3 +56,8 @@ age_max_months: 36
 2. 家にあるおもちゃを月齢の表に当てはめ、使わなくなったものはしまう
 3. 小部品と対象年齢の表示を確認する
 4. 足りない遊び（見る・握る・音・積むなど）を1つ決めて選ぶ
+
+## 出典
+
+- [知育玩具0歳向けおすすめ｜月齢別の選び方と発達に合う遊び方](https://toshigoro.com/chiiku-omocha-0sai)
+- [0〜2歳の知育玩具の選び方](https://www.gakudo-kuchikomi.com/guide/goods/0-2sai-chiiku-omocha)

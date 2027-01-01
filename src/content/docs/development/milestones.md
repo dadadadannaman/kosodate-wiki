@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 18
 ---
 
-- **対象**: 0〜1歳半の赤ちゃんの保護者
-- **出典**: [こども家庭庁「令和5年乳幼児身体発育調査」](https://www.cfa.go.jp/policies/boshihoken/r5-nyuuyoujityousa)／[米国CDC 発達マイルストーン](https://www.cdc.gov/act-early/media/pdfs/2025/06/Milestone-Brochure.pdf)（75%以上の子ができる月齢）
+## 概要
+
+首すわり・寝返り・おすわりなどの時期と、月齢ごとの様子について記述しています。
+
+対象は0〜1歳半の赤ちゃんの保護者です。
 
 ## 結論
 
@@ -45,3 +48,7 @@ age_max_months: 18
 - 安全の備え（寝返りで落ちない場所に寝かせる、床の小さい物を片づける）は、早い子が始める月に合わせます
 - 遅れが気になるときは、目安の表だけで判断せず、健診や小児科で相談してください
 - 早産の場合は、出生予定日から数えた修正月齢で見ることがあります
+
+## 出典
+
+- [こども家庭庁「令和5年乳幼児身体発育調査」](https://www.cfa.go.jp/policies/boshihoken/r5-nyuuyoujityousa)／[米国CDC 発達マイルストーン](https://www.cdc.gov/act-early/media/pdfs/2025/06/Milestone-Brochure.pdf)（75%以上の子ができる月齢）

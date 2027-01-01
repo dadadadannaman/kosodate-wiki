@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 72
 ---
 
-- **対象**: 0〜6歳の子どもの保護者
-- **出典**: [ベビーカー人気ブランド10選（ベビー用品ラボ）](https://babylab.jp/brand/)、[紙おむつ市場調査2026（コズレ）](https://www.mapion.co.jp/news/release/dn0000353243-all/)、[知育玩具の人気ブランド6選（And TOYBOX）](https://and-toybox.com/blog/chiiku-gangu-brand-guide/)
+## 概要
+
+ベビーカー・チャイルドシート、哺乳瓶・ミルク、おむつ、おもちゃ、抱っこ紐など、分野ごとの定番ブランド一覧について記述しています。
+
+対象は0〜6歳の子どもの保護者です。
 
 ## 結論
 
@@ -91,3 +94,9 @@ BRIO（ブリオ、スウェーデン発の木製レール）、Hape（ハペ、
 - **西松屋・バースデイ**: 普段着と消耗品を低価格でそろえる専門店
 - **アカチャンホンポ・ベビーザらス**: ベビーカーやチャイルドシートなど大型用品を実物で比べられる専門店
 - **百貨店の子供服フロア**: ミキハウス、ファミリアなどの老舗ブランドと出産祝い
+
+## 出典
+
+- [ベビーカー人気ブランド10選（ベビー用品ラボ）](https://babylab.jp/brand/)
+- [紙おむつ市場調査2026（コズレ）](https://www.mapion.co.jp/news/release/dn0000353243-all/)
+- [知育玩具の人気ブランド6選（And TOYBOX）](https://and-toybox.com/blog/chiiku-gangu-brand-guide/)

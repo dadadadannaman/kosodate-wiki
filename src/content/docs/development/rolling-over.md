@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 12
 ---
 
-- **対象**: 0〜1歳の子どもの保護者
-- **出典**: [寝返り・ハイハイをしない:目安の幅と相談する時期（Hiroshi）](https://hiroshi.dad/kosodate/hattatsu/negaeri-haihai/)、[寝返りはいつから？事故防止やサポート方法（LITALICO発達ナビ）](https://h-navi.jp/column/article/35030038)
+## 概要
+
+寝返りの時期の目安、国の調査での割合、前兆、寝返り後の睡眠と事故の注意、相談の目安について記述しています。
+
+対象は0〜1歳の子どもの保護者です。
 
 ## 結論
 
@@ -57,3 +60,8 @@ age_max_months: 12
 - 生後5〜6か月を過ぎても首すわりが完了していない、視線が合わない、あやし笑いがない、全身が硬く反り返る、またはぐにゃぐにゃで張りが弱い、といった様子が一緒にある場合は、健診の機会に相談します
 
 心配な場合は、月齢にかかわらず相談してかまいません。
+
+## 出典
+
+- [寝返り・ハイハイをしない:目安の幅と相談する時期（Hiroshi）](https://hiroshi.dad/kosodate/hattatsu/negaeri-haihai/)
+- [寝返りはいつから？事故防止やサポート方法（LITALICO発達ナビ）](https://h-navi.jp/column/article/35030038)

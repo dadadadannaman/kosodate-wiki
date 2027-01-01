@@ -6,8 +6,11 @@ age_max_months: 12
 description: 開始時期の目安と、最初の進め方
 ---
 
-- **対象**: 生後4〜6か月頃の子どもの保護者
-- **出典**: [授乳・離乳の支援ガイド（2019年3月、こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)
+## 概要
+
+開始時期の目安と、最初の進め方について記述しています。
+
+対象は生後4〜6か月頃の子どもの保護者です。
 
 ## 結論
 
@@ -61,3 +64,8 @@ description: 開始時期の目安と、最初の進め方
 - 食物アレルギーが疑われる症状が見られた場合は、自己判断で対応せず、医師の診断に基づいて進めます。
 - 子どもに湿疹がある場合や、すでに食物アレルギーの診断がされている場合は、医師の指示に基づいて行います。
 - 離乳が順調に進まず鉄欠乏のリスクが高い場合や、適当な体重増加が見られない場合は、医師に相談します。
+
+## 出典
+
+- [授乳・離乳の支援ガイド（2019年3月
+- こども家庭庁掲載PDF）](https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/ff38becb-bbd1-41f3-a95e-3a22ddac09d8/8ad42093/20230401_policies_boshihoken_123.pdf)

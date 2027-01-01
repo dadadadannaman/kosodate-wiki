@@ -6,8 +6,11 @@ age_min_months: 0
 age_max_months: 144
 ---
 
-- **対象**: 0〜12歳の子どもの保護者
-- **出典**: [質のいいベビー服の見極め方とおすすめブランド11選（BabyGoose）](https://www.babygoose.jp/c/column/hq-cloth)、[ベビー服＆キッズ服のおすすめブランド28選（リトルチェリー）](https://www.littlecherry.jp/articles/baby-kids-clothing-brands)、[子供服のおすすめブランド20選（sakidori）](https://sakidori.co/article/1879542)
+## 概要
+
+日本で定番の子供服ブランドを、老舗・普段着・海外ブランドに分けてまとめた一覧について記述しています。
+
+対象は0〜12歳の子どもの保護者です。
 
 ## 結論
 
@@ -81,3 +84,9 @@ age_max_months: 144
 - **毎日の普段着・保育園の着替え**: ユニクロ・西松屋・バースデイ・無印良品で洗い替えを多めにそろえる
 - **お出かけ・記念日・出産祝い**: ミキハウス・ファミリア・ラルフローレン・ボンポワン
 - サイズは月齢ではなく身長・体重で選ぶのが基本です。詳しくは[子どもの服装（サイズ・素材・安全）](/kosodate-wiki/play/child-clothing/)を参照してください
+
+## 出典
+
+- [質のいいベビー服の見極め方とおすすめブランド11選（BabyGoose）](https://www.babygoose.jp/c/column/hq-cloth)
+- [ベビー服＆キッズ服のおすすめブランド28選（リトルチェリー）](https://www.littlecherry.jp/articles/baby-kids-clothing-brands)
+- [子供服のおすすめブランド20選（sakidori）](https://sakidori.co/article/1879542)

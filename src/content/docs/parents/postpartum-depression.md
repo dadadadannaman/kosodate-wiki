@@ -6,8 +6,11 @@ age_max_months: 12
 description: マタニティブルーズとの違い、症状、相談先と産後ケア
 ---
 
-- **対象**: 出産後の母親と、そのパートナー・家族
-- **出典**: [産後うつの症状とは（ワキタ産婦人科）](https://wakita-sanfujinka.com/blog/postpartum-depression-symptoms)／[産後うつとは（femnote）](https://fem-tech.co.jp/articles/ninkatsu/postpartum/postpartum-depression/)
+## 概要
+
+マタニティブルーズとの違い、症状、相談先と産後ケアについて記述しています。
+
+対象は出産後の母親と、そのパートナー・家族です。
 
 ## 結論
 
@@ -58,7 +61,6 @@ description: マタニティブルーズとの違い、症状、相談先と産�
 - 申請: 電子申請フォーム、または窓口（事前予約が必要）
 - 問い合わせ: こども家庭課 母子保健係 098-876-6825
 
-出典: [浦添市の産後ケア助成ガイド](https://www.sangocare-hotels.jp/urasoe-sango-care/)（浦添市公式サイト「産後ケア事業」に基づく、2026年9月確認）
 
 ## パートナー・家族ができること
 
@@ -70,3 +72,8 @@ description: マタニティブルーズとの違い、症状、相談先と産�
 ## 親の実例
 
 （まだありません。経験談は一般論と分けてここに書きます。）
+
+## 出典
+
+- [浦添市の産後ケア助成ガイド](https://www.sangocare-hotels.jp/urasoe-sango-care/)（浦添市公式サイト「産後ケア事業」に基づく
+- 2026年9月確認）

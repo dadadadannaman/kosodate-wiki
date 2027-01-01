@@ -537,3 +537,10 @@ main h1 { margin-top: 0; }
 }
 .content-panel + .content-panel { border-top: none; padding-top: 0; }
 .content-panel + .content-panel > .sl-container { border-top: 1px solid #e2e4e7; padding-top: 1rem; }
+.sl-markdown-content .wiki-category-card a,
+.sl-markdown-content .wiki-category-cards a,
+.sl-markdown-content .wiki-panel a,
+.sl-markdown-content .wiki-article-list a,
+.sl-markdown-content .wiki-list a { text-decoration: none; }
+.wiki-article-list li,
+.wiki-list li { border-bottom: none; border-top: none; }

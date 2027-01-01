@@ -36,7 +36,36 @@ const isCatIndex = parts.length === 2 && parts[1] === 'index';
 		<span aria-current="page">{entry.data.title}</span>
 	</nav>
 )}
-<Default />
+<div class="wiki-title-row">
+	<Default />
+	<button type="button" class="wiki-copy-link" aria-label="このページのリンクをコピー">
+		<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+		<span class="wiki-copy-link-label">リンクをコピー</span>
+	</button>
+</div>
+<script>
+	document.querySelectorAll('.wiki-copy-link').forEach((btn) => {
+		btn.addEventListener('click', async () => {
+			const url = location.origin + location.pathname;
+			try {
+				await navigator.clipboard.writeText(url);
+			} catch {
+				const ta = document.createElement('textarea');
+				ta.value = url;
+				document.body.appendChild(ta);
+				ta.select();
+				document.execCommand('copy');
+				ta.remove();
+			}
+			const label = btn.querySelector('.wiki-copy-link-label');
+			if (label) {
+				const orig = label.textContent;
+				label.textContent = 'コピーしました';
+				setTimeout(() => { label.textContent = orig; }, 1600);
+			}
+		});
+	});
+</script>
 {(age || updated) && (
 	<p class="wiki-age">
 		{age && <span>対象月齢: {age}</span>}
@@ -45,6 +74,29 @@ const isCatIndex = parts.length === 2 && parts[1] === 'index';
 	</p>
 )}
 <style>
+	.wiki-title-row {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		flex-wrap: wrap;
+	}
+	.wiki-copy-link {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.3rem;
+		flex: none;
+		padding: 0.25rem 0.5rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 0.375rem;
+		background: transparent;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+		cursor: pointer;
+	}
+	.wiki-copy-link:hover {
+		color: var(--sl-color-text);
+		border-color: var(--sl-color-gray-4);
+	}
 	.wiki-breadcrumb {
 		display: flex;
 		flex-wrap: wrap;

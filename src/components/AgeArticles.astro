@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import { formatAgeRange } from '../lib/age';
+const { min, max, pregnancy } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const categoryNames: Record<string, string> = {
+	pregnancy: '妊娠・出産', feeding: '食事', health: '健康・病気', development: '発達',
+	play: '遊び・学び', behavior: '行動・心・しつけ', school: '保育園・幼稚園・学校',
+	parents: '親の体と心', knowhow: 'ノウハウ',
+};
+const docs = (await getCollection('docs'))
+	.filter((d) => d.id.includes('/') && !d.id.endsWith('/index') && !d.id.startsWith('meta/'))
+	.filter((d) => {
+		if (pregnancy) return d.id.startsWith('pregnancy/');
+		const lo = d.data.age_min_months ?? 0;
+		const hi = d.data.age_max_months ?? Number.MAX_SAFE_INTEGER;
+		return lo <= max && hi >= min;
+	})
+	.sort((a, b) =>
+		(a.data.age_min_months ?? 0) - (b.data.age_min_months ?? 0) ||
+		(a.data.age_max_months ?? 0) - (b.data.age_max_months ?? 0) ||
+		a.data.title.localeCompare(b.data.title, 'ja'));
+---
+{docs.length ? (
+	<div class="wiki-article-rows">
+		{docs.map((d) => (
+			<a class="wiki-article-row" href={`${base}/${d.id}/`}>
+				<span class="wiki-article-cat">{categoryNames[d.id.split('/')[0]] ?? ''}</span>
+				<span class="wiki-article-title">{d.data.title}</span>
+				{formatAgeRange(d.data.age_min_months, d.data.age_max_months) && (
+					<span class="wiki-article-age">{formatAgeRange(d.data.age_min_months, d.data.age_max_months)}</span>
+				)}
+			</a>
+		))}
+	</div>
+) : (<p>記事はまだありません。</p>)}
+<style>
+	.wiki-article-rows{display:flex;flex-direction:column}
+	.wiki-article-row{display:flex;align-items:baseline;gap:.75rem;padding:.45rem .2rem;border-bottom:1px solid #e2e4e7;color:#20252b;text-decoration:none}
+	.wiki-article-row:first-child{border-top:1px solid #e2e4e7}
+	.wiki-article-cat{flex-shrink:0;color:#6b7280;font-size:.8rem;white-space:nowrap}
+	.wiki-article-title{flex:1}
+	.wiki-article-age{flex-shrink:0;color:#6b7280;font-size:.8rem;white-space:nowrap}
+	.wiki-article-row:hover{background:#fafafa}
+</style>

@@ -1,11 +1,19 @@
 ---
+import { getCollection } from 'astro:content';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const { limit } = Astro.props;
+const docs = await getCollection('docs');
+const dates: Record<string, string> = {};
+for (const d of docs) {
+	if (d.data.updated) dates[`${base}/${d.id}/`] = d.data.updated.toISOString().slice(0, 10).replaceAll('-', '/');
+}
 ---
 <div class="wiki-panel wiki-favorites-panel" data-fav-limit={limit}>
-	<ul class="wiki-list wiki-favorites-list"></ul>
+	<ul class="wiki-article-list wiki-favorites-list"></ul>
 	<p class="wiki-favorites-empty" hidden>お気に入りはまだありません。各記事のタイトル横のブックマークアイコンで追加できます。</p>
 </div>
-<script>
+<script define:vars={{ dates }}>
 	const FAV_KEY = 'kosodate-wiki-favorites';
 	const loadFavs = () => {
 		try { return JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); } catch { return []; }
@@ -20,44 +28,19 @@ const { limit } = Astro.props;
 		empty.hidden = favs.length > 0;
 		for (const fav of limit ? favs.slice(0, limit) : favs) {
 			const li = document.createElement('li');
-			li.className = 'wiki-favorites-item';
+			const meta = document.createElement('span');
+			meta.className = 'wiki-meta';
+			meta.textContent = dates[fav.path] || '';
 			const a = document.createElement('a');
 			a.href = fav.path;
 			a.textContent = fav.title;
-			const btn = document.createElement('button');
-			btn.type = 'button';
-			btn.className = 'wiki-favorites-remove';
-			btn.setAttribute('aria-label', `${fav.title}をお気に入りから外す`);
-			btn.title = 'お気に入りから外す';
-			btn.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>';
-			btn.addEventListener('click', () => {
-				const next = loadFavs().filter((f) => f.path !== fav.path);
-				localStorage.setItem(FAV_KEY, JSON.stringify(next));
-				document.querySelectorAll('.wiki-favorites-panel').forEach(renderPanel);
-			});
-			li.append(a, btn);
+			li.append(meta, a);
 			list.appendChild(li);
 		}
 	};
 	document.querySelectorAll('.wiki-favorites-panel').forEach(renderPanel);
 </script>
 <style>
-	.wiki-favorites-item {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: 1rem;
-	}
-	.wiki-favorites-remove {
-		display: inline-flex;
-		flex: none;
-		padding: 0.35rem;
-		border: none;
-		background: transparent;
-		color: var(--sl-color-text-accent, #306182);
-		cursor: pointer;
-		border-radius: 0.375rem;
-	}
 	.wiki-favorites-empty {
 		margin: 0;
 		color: var(--sl-color-gray-3);

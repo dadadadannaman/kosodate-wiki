@@ -1,24 +1,36 @@
 ---
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const items = [
-	['pregnancy', '妊娠中'], ['0-2', '0〜2か月'], ['3-5', '3〜5か月'], ['6-8', '6〜8か月'],
-	['9-11', '9〜11か月'], ['1', '1歳'], ['2', '2歳'], ['3', '3歳以上'],
-];
+const months = [0,1,2,3,4,5,6,7,8,9,10,11,12,18,24,36,48,60,72];
+const label = (m: number) => m < 12 ? `${m}か月` : (m % 12 === 0 ? `${m/12}歳` : `${Math.floor(m/12)}歳${m%12}か月`);
 ---
 <div class="wiki-age-filter" data-base={base}>
-	<select id="wiki-age-select" aria-label="月齢を選ぶ">
-		<option value="">月齢を選ぶ</option>
-		{items.map(([slug, label]) => <option value={slug}>{label}</option>)}
+	<select id="wiki-age-from" aria-label="月齢の下限">
+		<option value="">下限なし</option>
+		{months.map((m) => <option value={m}>{label(m)}</option>)}
 	</select>
+	<span>〜</span>
+	<select id="wiki-age-to" aria-label="月齢の上限">
+		<option value="">上限なし</option>
+		{months.map((m) => <option value={m}>{label(m)}</option>)}
+	</select>
+	<button id="wiki-age-go" type="button">探す</button>
 </div>
 <script>
 	const wrap = document.querySelector('.wiki-age-filter') as HTMLElement;
-	const select = document.getElementById('wiki-age-select') as HTMLSelectElement;
-	select.addEventListener('change', () => {
-		if (select.value) location.href = `${wrap.dataset.base}/age/${select.value}/`;
+	const from = document.getElementById('wiki-age-from') as HTMLSelectElement;
+	const to = document.getElementById('wiki-age-to') as HTMLSelectElement;
+	const go = document.getElementById('wiki-age-go') as HTMLButtonElement;
+	go.addEventListener('click', () => {
+		const params = new URLSearchParams();
+		if (from.value) params.set('from', from.value);
+		if (to.value) params.set('to', to.value);
+		const qs = params.toString();
+		location.href = `${wrap.dataset.base}/age/range/${qs ? `?${qs}` : ''}`;
 	});
 </script>
 <style>
-	.wiki-age-filter{margin:.5rem 0 1rem}
-	#wiki-age-select{font:inherit;font-size:.95rem;color:#20252b;background:#fff;border:1px solid #d6dae0;border-radius:8px;padding:.45rem .7rem;max-width:100%}
+	.wiki-age-filter{display:flex;align-items:center;gap:.5rem;margin:.5rem 0 1rem;flex-wrap:wrap}
+	.wiki-age-filter select{font:inherit;font-size:.95rem;color:#20252b;background:#fff;border:1px solid #d6dae0;border-radius:8px;padding:.45rem .7rem}
+	#wiki-age-go{font:inherit;font-size:.95rem;color:#20252b;background:#fff;border:1px solid #d6dae0;border-radius:8px;padding:.45rem 1rem;cursor:pointer}
+	#wiki-age-go:hover{background:#f3f4f5}
 </style>

@@ -1,0 +1,51 @@
+---
+import { getCollection } from 'astro:content';
+import { formatAgeRange } from '../lib/age';
+const categories: [string, string][] = [
+	['pregnancy', '妊娠・出産'], ['feeding', '食事'], ['health', '健康・病気'], ['development', '発達'],
+	['play', '遊び・学び'], ['behavior', '行動・心・しつけ'], ['school', '保育園・幼稚園・学校'],
+	['parents', '親の体と心'], ['knowhow', 'ノウハウ'],
+];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const docs = (await getCollection('docs'))
+	.filter((d) => d.id.includes('/') && !d.id.endsWith('/index') && !d.id.startsWith('meta/') && !d.id.startsWith('age/'))
+	.map((d) => ({ id: d.id, title: d.data.title, lo: d.data.age_min_months ?? 0, hi: d.data.age_max_months ?? 999, range: formatAgeRange(d.data.age_min_months, d.data.age_max_months) }));
+---
+<div class="wiki-age-range" data-base={base} data-docs={JSON.stringify(docs)} data-categories={JSON.stringify(categories)}>
+	<p class="wiki-age-range-query" id="wiki-age-range-query"></p>
+	<div id="wiki-age-range-results"></div>
+</div>
+<script>
+	const wrap = document.querySelector('.wiki-age-range') as HTMLElement;
+	const base = wrap.dataset.base;
+	const docs = JSON.parse(wrap.dataset.docs || '[]');
+	const categories = JSON.parse(wrap.dataset.categories || '[]');
+	const params = new URLSearchParams(location.search);
+	const fromRaw = params.get('from'); const toRaw = params.get('to');
+	const from = fromRaw === null || fromRaw === '' ? null : Number(fromRaw);
+	const to = toRaw === null || toRaw === '' ? null : Number(toRaw);
+	const label = (m: number) => m < 12 ? `${m}か月` : (m % 12 === 0 ? `${m/12}歳` : `${Math.floor(m/12)}歳${m%12}か月`);
+	const queryEl = document.getElementById('wiki-age-range-query') as HTMLElement;
+	queryEl.textContent = `${from === null ? '下限なし' : label(from)} 〜 ${to === null ? '上限なし' : label(to)}`;
+	const matched = docs.filter((d: any) => (to === null || d.lo <= to) && (from === null || d.hi >= from));
+	const resultsEl = document.getElementById('wiki-age-range-results') as HTMLElement;
+	if (!matched.length) {
+		resultsEl.innerHTML = '<p>記事はまだありません。</p>';
+	} else {
+		resultsEl.innerHTML = categories.map(([dir, name]: [string, string]) => {
+			const group = matched.filter((d: any) => d.id.startsWith(dir + '/'))
+				.sort((a: any, b: any) => a.lo - b.lo || a.hi - b.hi || a.title.localeCompare(b.title, 'ja'));
+			if (!group.length) return '';
+			return `<section><h2>${name}</h2><div class="wiki-article-rows">${group.map((d: any) =>
+				`<a class="wiki-article-row" href="${base}/${d.id}/"><span>${d.title}</span>${d.range ? `<span class="wiki-article-age">${d.range}</span>` : ''}</a>`).join('')}</div></section>`;
+		}).join('');
+	}
+</script>
+<style>
+	.wiki-age-range-query{color:#6b7280;font-size:.92rem}
+	:global(.wiki-article-rows){display:flex;flex-direction:column}
+	:global(.wiki-article-row){display:flex;align-items:baseline;justify-content:space-between;gap:.75rem;padding:.45rem .2rem;border-bottom:1px solid #e2e4e7;color:#20252b;text-decoration:none}
+	:global(.wiki-article-row:first-child){border-top:1px solid #e2e4e7}
+	:global(.wiki-article-age){flex-shrink:0;color:#6b7280;font-size:.8rem;white-space:nowrap}
+	:global(.wiki-article-row:hover){background:#fafafa}
+</style>

@@ -22,7 +22,8 @@ const base = import.meta.env.BASE_URL;
 				const pf = await import(/* @vite-ignore */ `${base}pagefind/pagefind.js`);
 				await pf.init();
 				const search = await pf.search(q);
-				const isExcluded = (u: string) => u === base || u === `${base}recent/` || u === `${base}search/` || u === `${base}favorites/` || u.startsWith(`${base}age/`);
+				const categoryUrls = ['pregnancy','feeding','health','development','play','behavior','school','parents','knowhow'].map((c) => `${base}${c}/`);
+				const isExcluded = (u: string) => categoryUrls.includes(u) || u === base || u === `${base}recent/` || u === `${base}search/` || u === `${base}favorites/` || u.startsWith(`${base}age/`);
 				const allItems = await Promise.all(search.results.map((r: any) => r.data()));
 				const items = allItems.filter((it: any) => !isExcluded(it.url));
 				if (!items.length) {

@@ -17,7 +17,7 @@ export default defineConfig({
 			sidebar: [
 			{ label: 'お気に入り', link: '/favorites/' },
 			{ label: '妊娠・出産', collapsed: true, items: [{ autogenerate: { directory: 'pregnancy' } }] },
-			{ label: '食事', collapsed: true, items: [{ slug: 'feeding/weaning-start' }, { slug: 'feeding/weaning-stages' }, { slug: 'feeding/milk-types' }] },
+			{ label: '食事', collapsed: true, items: [{ slug: 'feeding/weaning-start' }, { slug: 'feeding/weaning-stages' }, { slug: 'feeding/milk-types' }, { slug: 'feeding/milk-amount' }] },
 			{ label: '健康・病気', collapsed: true, items: [{ slug: 'health/body-temperature' }, { slug: 'health/vaccination' }, { slug: 'health/emergency-contacts' }, { slug: 'health/online-medical' }, { slug: 'health/baby-illnesses' }, { slug: 'health/diaper' }, { slug: 'health/head-shape' }, { slug: 'health/sleep-training' }, { slug: 'health/child-allergy' }, { slug: 'health/pacifier' }, { slug: 'health/co-sleeping' }, { slug: 'health/baby-bath' }, { slug: 'health/sids' }, { slug: 'health/head-turning-preference' }, { slug: 'health/neonatal-jaundice' }] },
 			{ label: '発達', collapsed: true, items: [{ autogenerate: { directory: 'development' } }] },
 			{ label: '遊び・学び', collapsed: true, items: [{ autogenerate: { directory: 'play' } }] },
